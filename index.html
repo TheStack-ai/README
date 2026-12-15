@@ -240,7 +240,7 @@ function viewHome(){
   app.appendChild(route);
   app.appendChild(el("div", '<div class="sub" style="margin-top:18px">Your progress and quiz scores stay on this device. ' +
     'Every sound here is also in the book, behind the QR code on the page.</div>'));
-  app.appendChild(el("footer", '<div class="end">READ SEOUL · VOL. 1 · 108 pages · thestack-ai.github.io/read-seoul</div>'));
+  app.appendChild(el("footer", '<div class="end">READ SEOUL · VOL. 1 · 108 pages · thestack-ai.github.io/README</div>'));
 }
 
 /* ---------- station ---------- */
@@ -463,7 +463,7 @@ function route(){
   } else if(name === "phrases"){
     document.querySelector('nav.tabs a[data-tab="phrases"]').setAttribute("aria-current","true");
     viewPhrases();
-  } else if(name === "signs"){
+  } else if(name === "signs" || name === "s9"){
     document.querySelector('nav.tabs a[data-tab="signs"]').setAttribute("aria-current","true");
     viewSigns();
   } else {

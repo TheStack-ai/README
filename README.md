@@ -4,7 +4,7 @@ The free companion site for **READ SEOUL, Vol. 1** (Hangul & K-Culture Workbook,
 Every QR code printed in the book points here:
 
 ```
-https://thestack-ai.github.io/read-seoul/#s1   … #s8
+https://thestack-ai.github.io/README/#s1   … #s9
 ```
 
 ## What is in here

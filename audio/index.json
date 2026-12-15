@@ -1,0 +1,959 @@
+{
+ "L01": {
+  "id": "L01",
+  "kind": "letter",
+  "ch": "ㄱ",
+  "text": "가방",
+  "rom": "ga-bang",
+  "en": "bag",
+  "file": "audio/l01.mp3",
+  "seconds": 0
+ },
+ "L02": {
+  "id": "L02",
+  "kind": "letter",
+  "ch": "ㄴ",
+  "text": "나무",
+  "rom": "na-mu",
+  "en": "tree",
+  "file": "audio/l02.mp3",
+  "seconds": 1
+ },
+ "L03": {
+  "id": "L03",
+  "kind": "letter",
+  "ch": "ㄷ",
+  "text": "다리",
+  "rom": "da-ri",
+  "en": "bridge · leg",
+  "file": "audio/l03.mp3",
+  "seconds": 0
+ },
+ "L04": {
+  "id": "L04",
+  "kind": "letter",
+  "ch": "ㄹ",
+  "text": "라면",
+  "rom": "ra-myeon",
+  "en": "ramyeon noodles",
+  "file": "audio/l04.mp3",
+  "seconds": 1
+ },
+ "L05": {
+  "id": "L05",
+  "kind": "letter",
+  "ch": "ㅁ",
+  "text": "물",
+  "rom": "mul",
+  "en": "water",
+  "file": "audio/l05.mp3",
+  "seconds": 0
+ },
+ "L06": {
+  "id": "L06",
+  "kind": "letter",
+  "ch": "ㅂ",
+  "text": "바다",
+  "rom": "ba-da",
+  "en": "sea",
+  "file": "audio/l06.mp3",
+  "seconds": 0
+ },
+ "L07": {
+  "id": "L07",
+  "kind": "letter",
+  "ch": "ㅅ",
+  "text": "사람",
+  "rom": "sa-ram",
+  "en": "person",
+  "file": "audio/l07.mp3",
+  "seconds": 0
+ },
+ "L08": {
+  "id": "L08",
+  "kind": "letter",
+  "ch": "ㅇ",
+  "text": "역",
+  "rom": "yeok",
+  "en": "station",
+  "file": "audio/l08.mp3",
+  "seconds": 0
+ },
+ "L09": {
+  "id": "L09",
+  "kind": "letter",
+  "ch": "ㅈ",
+  "text": "지하철",
+  "rom": "ji-ha-cheol",
+  "en": "subway",
+  "file": "audio/l09.mp3",
+  "seconds": 1
+ },
+ "L10": {
+  "id": "L10",
+  "kind": "letter",
+  "ch": "ㅊ",
+  "text": "출구",
+  "rom": "chul-gu",
+  "en": "exit",
+  "file": "audio/l10.mp3",
+  "seconds": 1
+ },
+ "L11": {
+  "id": "L11",
+  "kind": "letter",
+  "ch": "ㅋ",
+  "text": "커피",
+  "rom": "keo-pi",
+  "en": "coffee",
+  "file": "audio/l11.mp3",
+  "seconds": 0
+ },
+ "L12": {
+  "id": "L12",
+  "kind": "letter",
+  "ch": "ㅌ",
+  "text": "티켓",
+  "rom": "ti-ket",
+  "en": "ticket",
+  "file": "audio/l12.mp3",
+  "seconds": 0
+ },
+ "L13": {
+  "id": "L13",
+  "kind": "letter",
+  "ch": "ㅍ",
+  "text": "피자",
+  "rom": "pi-ja",
+  "en": "pizza",
+  "file": "audio/l13.mp3",
+  "seconds": 1
+ },
+ "L14": {
+  "id": "L14",
+  "kind": "letter",
+  "ch": "ㅎ",
+  "text": "한글",
+  "rom": "Han-geul",
+  "en": "the Korean alphabet",
+  "file": "audio/l14.mp3",
+  "seconds": 1
+ },
+ "L15": {
+  "id": "L15",
+  "kind": "letter",
+  "ch": "ㅏ",
+  "text": "아이",
+  "rom": "a-i",
+  "en": "child",
+  "file": "audio/l15.mp3",
+  "seconds": 0
+ },
+ "L16": {
+  "id": "L16",
+  "kind": "letter",
+  "ch": "ㅑ",
+  "text": "야시장",
+  "rom": "ya-si-jang",
+  "en": "night market",
+  "file": "audio/l16.mp3",
+  "seconds": 1
+ },
+ "L17": {
+  "id": "L17",
+  "kind": "letter",
+  "ch": "ㅓ",
+  "text": "어머니",
+  "rom": "eo-meo-ni",
+  "en": "mother",
+  "file": "audio/l17.mp3",
+  "seconds": 1
+ },
+ "L18": {
+  "id": "L18",
+  "kind": "letter",
+  "ch": "ㅕ",
+  "text": "여권",
+  "rom": "yeo-gwon",
+  "en": "passport",
+  "file": "audio/l18.mp3",
+  "seconds": 1
+ },
+ "L19": {
+  "id": "L19",
+  "kind": "letter",
+  "ch": "ㅗ",
+  "text": "오이",
+  "rom": "o-i",
+  "en": "cucumber",
+  "file": "audio/l19.mp3",
+  "seconds": 1
+ },
+ "L20": {
+  "id": "L20",
+  "kind": "letter",
+  "ch": "ㅛ",
+  "text": "요금",
+  "rom": "yo-geum",
+  "en": "fare · fee",
+  "file": "audio/l20.mp3",
+  "seconds": 0
+ },
+ "L21": {
+  "id": "L21",
+  "kind": "letter",
+  "ch": "ㅜ",
+  "text": "우유",
+  "rom": "u-yu",
+  "en": "milk",
+  "file": "audio/l21.mp3",
+  "seconds": 0
+ },
+ "L22": {
+  "id": "L22",
+  "kind": "letter",
+  "ch": "ㅠ",
+  "text": "휴지",
+  "rom": "hyu-ji",
+  "en": "tissue · toilet paper",
+  "file": "audio/l22.mp3",
+  "seconds": 0
+ },
+ "L23": {
+  "id": "L23",
+  "kind": "letter",
+  "ch": "ㅡ",
+  "text": "그림",
+  "rom": "geu-rim",
+  "en": "picture",
+  "file": "audio/l23.mp3",
+  "seconds": 1
+ },
+ "L24": {
+  "id": "L24",
+  "kind": "letter",
+  "ch": "ㅣ",
+  "text": "이름",
+  "rom": "i-reum",
+  "en": "name",
+  "file": "audio/l24.mp3",
+  "seconds": 0
+ },
+ "L25": {
+  "id": "L25",
+  "kind": "letter",
+  "ch": "ㄲ",
+  "text": "꼬치",
+  "rom": "kko-chi",
+  "en": "skewer",
+  "file": "audio/l25.mp3",
+  "seconds": 0
+ },
+ "L26": {
+  "id": "L26",
+  "kind": "letter",
+  "ch": "ㄸ",
+  "text": "떡볶이",
+  "rom": "tteok-bo-kki",
+  "en": "spicy rice cakes",
+  "file": "audio/l26.mp3",
+  "seconds": 1
+ },
+ "L27": {
+  "id": "L27",
+  "kind": "letter",
+  "ch": "ㅃ",
+  "text": "빵",
+  "rom": "ppang",
+  "en": "bread",
+  "file": "audio/l27.mp3",
+  "seconds": 0
+ },
+ "L28": {
+  "id": "L28",
+  "kind": "letter",
+  "ch": "ㅆ",
+  "text": "쌀",
+  "rom": "ssal",
+  "en": "uncooked rice",
+  "file": "audio/l28.mp3",
+  "seconds": 0
+ },
+ "L29": {
+  "id": "L29",
+  "kind": "letter",
+  "ch": "ㅉ",
+  "text": "짜장",
+  "rom": "jja-jang",
+  "en": "black-bean noodles",
+  "file": "audio/l29.mp3",
+  "seconds": 1
+ },
+ "L30": {
+  "id": "L30",
+  "kind": "letter",
+  "ch": "ㅐ",
+  "text": "개찰구",
+  "rom": "gae-chal-gu",
+  "en": "ticket gate",
+  "file": "audio/l30.mp3",
+  "seconds": 1
+ },
+ "L31": {
+  "id": "L31",
+  "kind": "letter",
+  "ch": "ㅒ",
+  "text": "얘기",
+  "rom": "yae-gi",
+  "en": "story · chat",
+  "file": "audio/l31.mp3",
+  "seconds": 1
+ },
+ "L32": {
+  "id": "L32",
+  "kind": "letter",
+  "ch": "ㅔ",
+  "text": "메뉴",
+  "rom": "me-nyu",
+  "en": "menu",
+  "file": "audio/l32.mp3",
+  "seconds": 1
+ },
+ "L33": {
+  "id": "L33",
+  "kind": "letter",
+  "ch": "ㅖ",
+  "text": "예약",
+  "rom": "ye-yak",
+  "en": "reservation",
+  "file": "audio/l33.mp3",
+  "seconds": 0
+ },
+ "L34": {
+  "id": "L34",
+  "kind": "letter",
+  "ch": "ㅘ",
+  "text": "과자",
+  "rom": "gwa-ja",
+  "en": "snack · biscuit",
+  "file": "audio/l34.mp3",
+  "seconds": 1
+ },
+ "L35": {
+  "id": "L35",
+  "kind": "letter",
+  "ch": "ㅙ",
+  "text": "왜",
+  "rom": "wae",
+  "en": "why",
+  "file": "audio/l35.mp3",
+  "seconds": 1
+ },
+ "L36": {
+  "id": "L36",
+  "kind": "letter",
+  "ch": "ㅚ",
+  "text": "회사",
+  "rom": "hoe-sa",
+  "en": "company",
+  "file": "audio/l36.mp3",
+  "seconds": 0
+ },
+ "L37": {
+  "id": "L37",
+  "kind": "letter",
+  "ch": "ㅝ",
+  "text": "원",
+  "rom": "won",
+  "en": "the Korean currency",
+  "file": "audio/l37.mp3",
+  "seconds": 0
+ },
+ "L38": {
+  "id": "L38",
+  "kind": "letter",
+  "ch": "ㅞ",
+  "text": "웨이터",
+  "rom": "we-i-teo",
+  "en": "waiter",
+  "file": "audio/l38.mp3",
+  "seconds": 1
+ },
+ "L39": {
+  "id": "L39",
+  "kind": "letter",
+  "ch": "ㅟ",
+  "text": "위층",
+  "rom": "wi-cheung",
+  "en": "upstairs",
+  "file": "audio/l39.mp3",
+  "seconds": 1
+ },
+ "L40": {
+  "id": "L40",
+  "kind": "letter",
+  "ch": "ㅢ",
+  "text": "의사",
+  "rom": "ui-sa",
+  "en": "doctor",
+  "file": "audio/l40.mp3",
+  "seconds": 0
+ },
+ "P01": {
+  "id": "P01",
+  "kind": "phrase",
+  "station": 5,
+  "text": "아이스 아메리카노 한 잔 주세요",
+  "rom": "a-i-seu a-me-ri-ka-no han jan ju-se-yo",
+  "en": "One iced americano, please",
+  "file": "audio/p01.mp3",
+  "seconds": 2
+ },
+ "P02": {
+  "id": "P02",
+  "kind": "phrase",
+  "station": 5,
+  "text": "따뜻한 거 주세요",
+  "rom": "tta-tteut-han geo ju-se-yo",
+  "en": "A hot one, please",
+  "file": "audio/p02.mp3",
+  "seconds": 1
+ },
+ "P03": {
+  "id": "P03",
+  "kind": "phrase",
+  "station": 5,
+  "text": "포장해 주세요",
+  "rom": "po-jang-hae ju-se-yo",
+  "en": "To go, please",
+  "file": "audio/p03.mp3",
+  "seconds": 1
+ },
+ "P04": {
+  "id": "P04",
+  "kind": "phrase",
+  "station": 5,
+  "text": "여기서 마실게요",
+  "rom": "yeo-gi-seo ma-sil-ge-yo",
+  "en": "I'll drink it here",
+  "file": "audio/p04.mp3",
+  "seconds": 1
+ },
+ "P05": {
+  "id": "P05",
+  "kind": "phrase",
+  "station": 5,
+  "text": "사이즈 뭐 있어요?",
+  "rom": "sa-i-jeu mwo i-sseo-yo?",
+  "en": "What sizes do you have?",
+  "file": "audio/p05.mp3",
+  "seconds": 2
+ },
+ "P06": {
+  "id": "P06",
+  "kind": "phrase",
+  "station": 5,
+  "text": "얼음 빼 주세요",
+  "rom": "eo-reum ppae ju-se-yo",
+  "en": "No ice, please",
+  "file": "audio/p06.mp3",
+  "seconds": 1
+ },
+ "P07": {
+  "id": "P07",
+  "kind": "phrase",
+  "station": 5,
+  "text": "텀블러에 담아 주세요",
+  "rom": "teom-beul-leo-e da-ma ju-se-yo",
+  "en": "Could you put it in my tumbler?",
+  "file": "audio/p07.mp3",
+  "seconds": 1
+ },
+ "P08": {
+  "id": "P08",
+  "kind": "phrase",
+  "station": 5,
+  "text": "디카페인 되나요?",
+  "rom": "di-ka-pe-in doe-na-yo?",
+  "en": "Do you have decaf?",
+  "file": "audio/p08.mp3",
+  "seconds": 1
+ },
+ "P09": {
+  "id": "P09",
+  "kind": "phrase",
+  "station": 5,
+  "text": "샷 추가해 주세요",
+  "rom": "syat chu-ga-hae ju-se-yo",
+  "en": "An extra shot, please",
+  "file": "audio/p09.mp3",
+  "seconds": 1
+ },
+ "P10": {
+  "id": "P10",
+  "kind": "phrase",
+  "station": 5,
+  "text": "얼마예요?",
+  "rom": "eol-ma-ye-yo?",
+  "en": "How much is it?",
+  "file": "audio/p10.mp3",
+  "seconds": 1
+ },
+ "P11": {
+  "id": "P11",
+  "kind": "phrase",
+  "station": 5,
+  "text": "카드로 할게요",
+  "rom": "ka-deu-ro hal-ge-yo",
+  "en": "I'll pay by card",
+  "file": "audio/p11.mp3",
+  "seconds": 1
+ },
+ "P12": {
+  "id": "P12",
+  "kind": "phrase",
+  "station": 5,
+  "text": "와이파이 비밀번호 뭐예요?",
+  "rom": "wa-i-pa-i bi-mil-beon-ho mwo-ye-yo?",
+  "en": "What's the Wi-Fi password?",
+  "file": "audio/p12.mp3",
+  "seconds": 2
+ },
+ "P13": {
+  "id": "P13",
+  "kind": "phrase",
+  "station": 6,
+  "text": "강남역 어떻게 가요?",
+  "rom": "Gang-nam-nyeok eo-tteo-ke ga-yo?",
+  "en": "How do I get to Gangnam Station?",
+  "file": "audio/p13.mp3",
+  "seconds": 2
+ },
+ "P14": {
+  "id": "P14",
+  "kind": "phrase",
+  "station": 6,
+  "text": "몇 번 출구예요?",
+  "rom": "myeot beon chul-gu-ye-yo?",
+  "en": "Which exit number is it?",
+  "file": "audio/p14.mp3",
+  "seconds": 1
+ },
+ "P15": {
+  "id": "P15",
+  "kind": "phrase",
+  "station": 6,
+  "text": "2호선 타세요",
+  "rom": "i-ho-seon ta-se-yo",
+  "en": "Take line 2",
+  "file": "audio/p15.mp3",
+  "seconds": 1
+ },
+ "P16": {
+  "id": "P16",
+  "kind": "phrase",
+  "station": 6,
+  "text": "여기서 갈아타요?",
+  "rom": "yeo-gi-seo ga-ra-ta-yo?",
+  "en": "Do I transfer here?",
+  "file": "audio/p16.mp3",
+  "seconds": 1
+ },
+ "P17": {
+  "id": "P17",
+  "kind": "phrase",
+  "station": 6,
+  "text": "다음 역에서 내려요",
+  "rom": "da-eum yeo-ge-seo nae-ryeo-yo",
+  "en": "I get off at the next station",
+  "file": "audio/p17.mp3",
+  "seconds": 1
+ },
+ "P18": {
+  "id": "P18",
+  "kind": "phrase",
+  "station": 6,
+  "text": "왼쪽으로 가세요",
+  "rom": "oen-jjo-geu-ro ga-se-yo",
+  "en": "Go to the left",
+  "file": "audio/p18.mp3",
+  "seconds": 1
+ },
+ "P19": {
+  "id": "P19",
+  "kind": "phrase",
+  "station": 6,
+  "text": "쭉 가면 있어요",
+  "rom": "jjuk ga-myeon i-sseo-yo",
+  "en": "It's straight ahead",
+  "file": "audio/p19.mp3",
+  "seconds": 1
+ },
+ "P20": {
+  "id": "P20",
+  "kind": "phrase",
+  "station": 6,
+  "text": "화장실 어디예요?",
+  "rom": "hwa-jang-sil eo-di-ye-yo?",
+  "en": "Where is the restroom?",
+  "file": "audio/p20.mp3",
+  "seconds": 1
+ },
+ "P21": {
+  "id": "P21",
+  "kind": "phrase",
+  "station": 6,
+  "text": "택시 타는 곳이 어디예요?",
+  "rom": "taek-si ta-neun go-si eo-di-ye-yo?",
+  "en": "Where is the taxi stand?",
+  "file": "audio/p21.mp3",
+  "seconds": 2
+ },
+ "P22": {
+  "id": "P22",
+  "kind": "phrase",
+  "station": 6,
+  "text": "이거 몇 정거장이에요?",
+  "rom": "i-geo myeot jeong-geo-jang-i-e-yo?",
+  "en": "How many stops is it?",
+  "file": "audio/p22.mp3",
+  "seconds": 1
+ },
+ "P23": {
+  "id": "P23",
+  "kind": "phrase",
+  "station": 6,
+  "text": "지하철역이 가까워요?",
+  "rom": "ji-ha-cheol-yeo-gi ga-kka-wo-yo?",
+  "en": "Is the subway station close?",
+  "file": "audio/p23.mp3",
+  "seconds": 1
+ },
+ "P24": {
+  "id": "P24",
+  "kind": "phrase",
+  "station": 6,
+  "text": "길을 잃었어요",
+  "rom": "gi-reul i-reo-sseo-yo",
+  "en": "I'm lost",
+  "file": "audio/p24.mp3",
+  "seconds": 1
+ },
+ "P25": {
+  "id": "P25",
+  "kind": "phrase",
+  "station": 7,
+  "text": "떡볶이 하나 주세요",
+  "rom": "tteok-bo-kki ha-na ju-se-yo",
+  "en": "One tteokbokki, please",
+  "file": "audio/p25.mp3",
+  "seconds": 1
+ },
+ "P26": {
+  "id": "P26",
+  "kind": "phrase",
+  "station": 7,
+  "text": "덜 맵게 해 주세요",
+  "rom": "deol maep-ge hae ju-se-yo",
+  "en": "Less spicy, please",
+  "file": "audio/p26.mp3",
+  "seconds": 1
+ },
+ "P27": {
+  "id": "P27",
+  "kind": "phrase",
+  "station": 7,
+  "text": "안 맵게 해 주세요",
+  "rom": "an maep-ge hae ju-se-yo",
+  "en": "Not spicy at all, please",
+  "file": "audio/p27.mp3",
+  "seconds": 1
+ },
+ "P28": {
+  "id": "P28",
+  "kind": "phrase",
+  "station": 7,
+  "text": "이거 뭐예요?",
+  "rom": "i-geo mwo-ye-yo?",
+  "en": "What is this?",
+  "file": "audio/p28.mp3",
+  "seconds": 1
+ },
+ "P29": {
+  "id": "P29",
+  "kind": "phrase",
+  "station": 7,
+  "text": "두 개 주세요",
+  "rom": "du gae ju-se-yo",
+  "en": "Two, please",
+  "file": "audio/p29.mp3",
+  "seconds": 1
+ },
+ "P30": {
+  "id": "P30",
+  "kind": "phrase",
+  "station": 7,
+  "text": "계산은 어디서 해요?",
+  "rom": "gye-san-eun eo-di-seo hae-yo?",
+  "en": "Where do I pay?",
+  "file": "audio/p30.mp3",
+  "seconds": 1
+ },
+ "P31": {
+  "id": "P31",
+  "kind": "phrase",
+  "station": 7,
+  "text": "현금만 돼요?",
+  "rom": "hyeon-geum-man doe-yo?",
+  "en": "Cash only?",
+  "file": "audio/p31.mp3",
+  "seconds": 1
+ },
+ "P32": {
+  "id": "P32",
+  "kind": "phrase",
+  "station": 7,
+  "text": "봉투 하나 주세요",
+  "rom": "bong-tu ha-na ju-se-yo",
+  "en": "A bag, please",
+  "file": "audio/p32.mp3",
+  "seconds": 1
+ },
+ "P33": {
+  "id": "P33",
+  "kind": "phrase",
+  "station": 7,
+  "text": "진짜 맛있어요",
+  "rom": "jin-jja ma-si-sseo-yo",
+  "en": "It's really delicious",
+  "file": "audio/p33.mp3",
+  "seconds": 1
+ },
+ "P34": {
+  "id": "P34",
+  "kind": "phrase",
+  "station": 7,
+  "text": "하나 더 주세요",
+  "rom": "ha-na deo ju-se-yo",
+  "en": "One more, please",
+  "file": "audio/p34.mp3",
+  "seconds": 1
+ },
+ "P35": {
+  "id": "P35",
+  "kind": "phrase",
+  "station": 7,
+  "text": "포장해 주세요",
+  "rom": "po-jang-hae ju-se-yo",
+  "en": "Wrap it to go, please",
+  "file": "audio/p35.mp3",
+  "seconds": 1
+ },
+ "P36": {
+  "id": "P36",
+  "kind": "phrase",
+  "station": 7,
+  "text": "여기 앉아도 돼요?",
+  "rom": "yeo-gi an-ja-do dwae-yo?",
+  "en": "May I sit here?",
+  "file": "audio/p36.mp3",
+  "seconds": 1
+ },
+ "P37": {
+  "id": "P37",
+  "kind": "phrase",
+  "station": 8,
+  "text": "이거 얼마예요?",
+  "rom": "i-geo eol-ma-ye-yo?",
+  "en": "How much is this?",
+  "file": "audio/p37.mp3",
+  "seconds": 1
+ },
+ "P38": {
+  "id": "P38",
+  "kind": "phrase",
+  "station": 8,
+  "text": "봉지 필요 없어요",
+  "rom": "bong-ji pi-ryo eop-seo-yo",
+  "en": "I don't need a bag",
+  "file": "audio/p38.mp3",
+  "seconds": 1
+ },
+ "P39": {
+  "id": "P39",
+  "kind": "phrase",
+  "station": 8,
+  "text": "카드로 결제할게요",
+  "rom": "ka-deu-ro gyeol-je-hal-ge-yo",
+  "en": "I'll pay by card",
+  "file": "audio/p39.mp3",
+  "seconds": 1
+ },
+ "P40": {
+  "id": "P40",
+  "kind": "phrase",
+  "station": 8,
+  "text": "영수증 주세요",
+  "rom": "yeong-su-jeung ju-se-yo",
+  "en": "Receipt, please",
+  "file": "audio/p40.mp3",
+  "seconds": 1
+ },
+ "P41": {
+  "id": "P41",
+  "kind": "phrase",
+  "station": 8,
+  "text": "이거 입어봐도 돼요?",
+  "rom": "i-geo i-beo-bwa-do dwae-yo?",
+  "en": "May I try this on?",
+  "file": "audio/p41.mp3",
+  "seconds": 2
+ },
+ "P42": {
+  "id": "P42",
+  "kind": "phrase",
+  "station": 8,
+  "text": "더 큰 사이즈 있어요?",
+  "rom": "deo keun sa-i-jeu i-sseo-yo?",
+  "en": "Do you have a bigger size?",
+  "file": "audio/p42.mp3",
+  "seconds": 1
+ },
+ "P43": {
+  "id": "P43",
+  "kind": "phrase",
+  "station": 8,
+  "text": "다른 색 있어요?",
+  "rom": "da-reun saek i-sseo-yo?",
+  "en": "Do you have another colour?",
+  "file": "audio/p43.mp3",
+  "seconds": 1
+ },
+ "P44": {
+  "id": "P44",
+  "kind": "phrase",
+  "station": 8,
+  "text": "교환하고 싶어요",
+  "rom": "gyo-hwan-ha-go si-peo-yo",
+  "en": "I'd like to exchange this",
+  "file": "audio/p44.mp3",
+  "seconds": 1
+ },
+ "P45": {
+  "id": "P45",
+  "kind": "phrase",
+  "station": 8,
+  "text": "환불해 주세요",
+  "rom": "hwan-bul-hae ju-se-yo",
+  "en": "I'd like a refund",
+  "file": "audio/p45.mp3",
+  "seconds": 1
+ },
+ "P46": {
+  "id": "P46",
+  "kind": "phrase",
+  "station": 8,
+  "text": "할인 되나요?",
+  "rom": "ha-rin doe-na-yo?",
+  "en": "Is there a discount?",
+  "file": "audio/p46.mp3",
+  "seconds": 1
+ },
+ "P47": {
+  "id": "P47",
+  "kind": "phrase",
+  "station": 8,
+  "text": "포장해 주세요",
+  "rom": "po-jang-hae ju-se-yo",
+  "en": "Please wrap it",
+  "file": "audio/p47.mp3",
+  "seconds": 1
+ },
+ "P48": {
+  "id": "P48",
+  "kind": "phrase",
+  "station": 8,
+  "text": "계산해 주세요",
+  "rom": "gye-san-hae ju-se-yo",
+  "en": "I'd like to pay",
+  "file": "audio/p48.mp3",
+  "seconds": 1
+ },
+ "B01": {
+  "id": "B01",
+  "kind": "batchim",
+  "ch": "국",
+  "text": "국밥",
+  "rom": "guk-bap",
+  "en": "soup with rice",
+  "file": "audio/b01.mp3",
+  "seconds": 0,
+  "ok": true
+ },
+ "B02": {
+  "id": "B02",
+  "kind": "batchim",
+  "ch": "눈",
+  "text": "눈사람",
+  "rom": "nun-sa-ram",
+  "en": "snowman",
+  "file": "audio/b02.mp3",
+  "seconds": 1,
+  "ok": true
+ },
+ "B03": {
+  "id": "B03",
+  "kind": "batchim",
+  "ch": "곧",
+  "text": "곧 도착",
+  "rom": "got do-chak",
+  "en": "arriving soon",
+  "file": "audio/b03.mp3",
+  "seconds": 1,
+  "ok": true
+ },
+ "B04": {
+  "id": "B04",
+  "kind": "batchim",
+  "ch": "물",
+  "text": "물티슈",
+  "rom": "mul-ti-syu",
+  "en": "wet wipes",
+  "file": "audio/b04.mp3",
+  "seconds": 1,
+  "ok": true
+ },
+ "B05": {
+  "id": "B05",
+  "kind": "batchim",
+  "ch": "밤",
+  "text": "밤거리",
+  "rom": "bam-geo-ri",
+  "en": "night street",
+  "file": "audio/b05.mp3",
+  "seconds": 1,
+  "ok": true
+ },
+ "B06": {
+  "id": "B06",
+  "kind": "batchim",
+  "ch": "집",
+  "text": "맛집",
+  "rom": "mat-jip",
+  "en": "famous eatery",
+  "file": "audio/b06.mp3",
+  "seconds": 0,
+  "ok": true
+ },
+ "B07": {
+  "id": "B07",
+  "kind": "batchim",
+  "ch": "강",
+  "text": "한강",
+  "rom": "Han-gang",
+  "en": "Han River",
+  "file": "audio/b07.mp3",
+  "seconds": 1,
+  "ok": true
+ }
+}

@@ -3,7 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%20width%3D%22512%22%20height%3D%22512%22%20fill%3D%22none%22%3E%0A%20%20%3C%21--%20READ%20SEOUL%20Official%20Favicon%20%26%20App%20Symbol%3A%20%E2%80%94%28%E2%96%B6%29%E2%80%94%20%28Line%202%20Station%20%2B%20Native%20Audio%20Play%29%20--%3E%0A%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22200%22%20height%3D%22200%22%20rx%3D%22100%22%20fill%3D%22%23121316%22/%3E%0A%20%20%3Cg%20fill%3D%22%2300A651%22%3E%0A%20%20%20%20%3Crect%20x%3D%2218%22%20y%3D%2289.5%22%20width%3D%2228%22%20height%3D%2221%22/%3E%0A%20%20%20%20%3Crect%20x%3D%22154%22%20y%3D%2289.5%22%20width%3D%2228%22%20height%3D%2221%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M%20100%2042%20A%2058%2058%200%201%200%20100%20158%20A%2058%2058%200%201%200%20100%2042%20Z%0A%20%20%20%20%20%20%20%20%20%20%20%20%20M%20100%2063%20A%2037%2037%200%201%201%20100%20137%20A%2037%2037%200%201%201%20100%2063%20Z%22%20fill-rule%3D%22evenodd%22/%3E%0A%20%20%3C/g%3E%0A%20%20%3C%21--%20Optically%20balanced%20Audio%20Play%20Triangle%20%28%E2%96%B6%29%20--%3E%0A%20%20%3Cpath%20d%3D%22M%2088%2079.5%20L%20123.5%20100%20L%2088%20120.5%20Z%22%20fill%3D%22%23F4EFE6%22%20stroke%3D%22%23F4EFE6%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22/%3E%0A%3C/svg%3E">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple_touch_icon_180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
 <meta name="description" content="READ SEOUL — free audio, stroke order and quizzes for the Hangul workbook. No app, no login.">
 <title>Read Seoul</title>
 <style>
@@ -127,11 +134,52 @@
     border-bottom:1px solid var(--pale); font-size:14px; }
   .signbox .ln:last-child{ border-bottom:none; }
   .stack{ display:grid; gap:6px; }
+
+  /* === READ SEOUL OFFICIAL LOCKED BRAND SYSTEM v1.0 (5-Color Offset) === */
+  :root{
+    --ink:#121316; --body:#2B2D33; --gray:#585B63; --mid:#7A7E87;
+    --hair:rgba(18,19,22,0.16); --pale:#E5DEC9; --paper:#F4EFE6; --wash:#EAE3D5;
+    --green:#00A651; --vermilion:#FF4D2E; --cobalt:#0052CC;
+    --sans: 'Space Grotesk', 'Pretendard', -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#F4EFE6; --body:#DCD6C9; --gray:#A8A295; --mid:#827D72;
+           --hair:rgba(244,239,230,0.16); --pale:#26282E; --paper:#121316; --wash:#1A1C21; }
+  }
+  header.top{ border-bottom:1.5px solid var(--hair); }
+  .top .wrap{ align-items:center; }
+  .mark{ display:flex; align-items:center; color:var(--ink); }
+  .mark svg{ display:block; height:21px; width:auto; }
+  .vol{ font-family:var(--mono); font-size:10px; letter-spacing:.12em; color:#F4EFE6; background:var(--green); padding:3px 8px; font-weight:700; }
+  .state.done{ color:var(--green); }
+  .mini.on{ border-color:var(--green); color:var(--green); }
+  .opt.ok{ border-color:var(--green); background:rgba(0,166,81,0.12); }
+  .opt.no{ border-color:var(--vermilion); background:rgba(255,77,46,0.10); }
+  .progress i{ background:var(--green); }
+  nav.tabs a[aria-current="true"]{ color:var(--green); }
+  .cell, .phr, .opt{ border-radius:4px; }
+  .signbox{ border-radius:2px; border-color:var(--ink); }
+
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="mark">READ SEOUL</div><div class="vol">VOL. 1 · HANGUL &amp; K-CULTURE</div>
+  <div class="mark" aria-label="READ SEOUL"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 128" width="148" height="22" fill="none">
+  <!-- READ SEOUL Official Master 2 Wordmark (R≡AD S≡—O—UL) · Pure Vector Paths -->
+  
+  <g transform="translate(12, 14)">
+    <path d="M 0 0 H 45 C 63 0 73.5 9.4 73.5 26.2 C 73.5 39.0 67.2 47.6 55.8 51.2 C 66.5 54.0 70.2 61.8 71.2 74.5 C 72.0 85.2 72.5 94.5 75.5 100 H 54.8 C 52.8 94.8 52.2 87.2 51.4 76.5 C 50.2 62.5 46.2 58.0 34.5 58.0 H 19.8 V 100 H 0 Z M 19.8 16.2 V 42.2 H 41.2 C 49.8 42.2 53.8 37.6 53.8 29.2 C 53.8 20.8 49.8 16.2 41.2 16.2 Z" fill="currentColor" fill-rule="evenodd" transform="translate(0, 0)"/>
+    <rect x="87" y="0" width="68" height="19.4" fill="currentColor"/><rect x="87" y="40.3" width="68" height="19.4" fill="currentColor"/><rect x="87" y="80.6" width="68" height="19.4" fill="currentColor"/>
+    <path d="M 31.0 0 H 53.0 L 84.5 100 H 62.5 L 56.2 78.2 H 27.8 L 21.5 100 H 0 Z M 32.0 61.8 H 52.0 L 42.0 25.5 Z" fill="currentColor" fill-rule="evenodd" transform="translate(162, 0)"/>
+    <path d="M 0 0 H 39.5 C 64.5 0 77.5 17.5 77.5 50.0 C 77.5 82.5 64.5 100 39.5 100 H 0 Z M 19.8 16.8 V 83.2 H 38.5 C 51.8 83.2 57.5 72.0 57.5 50.0 C 57.5 28.0 51.8 16.8 38.5 16.8 Z" fill="currentColor" fill-rule="evenodd" transform="translate(252, 0)"/>
+    <path d="M 71.5 29.0 H 51.8 C 51.0 19.2 45.4 14.0 36.2 14.0 C 27.6 14.0 21.8 18.2 21.8 25.4 C 21.8 31.8 26.0 35.4 38.2 38.4 L 49.0 41.0 C 66.2 45.2 74.2 54.0 74.2 70.5 C 74.2 90.2 60.2 102.4 37.5 102.4 C 14.5 102.4 0 89.8 0 69.0 H 19.5 C 20.2 80.5 26.8 86.6 38.0 86.6 C 48.2 86.6 54.5 81.6 54.5 72.8 C 54.5 65.4 49.8 61.4 37.4 58.4 L 26.8 55.8 C 10.8 51.8 2.6 42.8 2.6 27.6 C 2.6 9.6 16.2 -2.4 36.6 -2.4 C 57.8 -2.4 70.6 9.6 71.5 29.0 Z" fill="currentColor" fill-rule="evenodd" transform="translate(374, 0)"/>
+    <rect x="461" y="0" width="68" height="19.4" fill="currentColor"/><rect x="461" y="40.3" width="68" height="19.4" fill="currentColor"/><rect x="461" y="80.6" width="68" height="19.4" fill="currentColor"/>
+    <g fill="#00A651"><rect x="538" y="40.4" width="18" height="19.2"/><rect x="650" y="40.4" width="18" height="19.2"/><path d="M 603.0 -2.200000000000003 A 52.2 52.2 0 1 0 603.0 102.2 A 52.2 52.2 0 1 0 603.0 -2.200000000000003 Z M 603.0 17.0 A 33.0 33.0 0 1 1 603.0 83.0 A 33.0 33.0 0 1 1 603.0 17.0 Z" fill-rule="evenodd"/></g>
+    <path d="M 0 0 H 19.8 V 62.2 C 19.8 77.2 25.8 85.2 38.0 85.2 C 50.2 85.2 56.2 77.2 56.2 62.2 V 0 H 76.0 V 63.2 C 76.0 88.2 61.8 102.4 38.0 102.4 C 14.2 102.4 0 88.2 0 63.2 Z" fill="currentColor" fill-rule="evenodd" transform="translate(677, 0)"/>
+    <path d="M 0 0 H 19.8 V 81.8 H 60.0 V 100 H 0 Z" fill="currentColor" fill-rule="evenodd" transform="translate(766, 0)"/>
+  </g>
+</svg></div><div class="vol">LINE 02 · VOL. 1</div>
 </div></header>
 
 <main id="app" class="wrap"></main>

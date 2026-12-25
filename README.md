@@ -11,25 +11,19 @@ https://thestack-ai.github.io/README/#s1   … #s9
 
 | Path | What it is |
 |---|---|
-| `index.html` | The whole app: route map, ten stations, stroke diagrams, quiz. One file, no external fonts or scripts. |
-| `audio/*.mp3` | 95 native Korean recordings — 40 letters (example word), 7 batchim, 48 phrases. |
-| `audio/index.json` | The manifest the build reads (id → file, text, romanisation, seconds). |
+| `index.html` | The whole app in one file: route map, stations S1–S9, stroke diagrams, quiz. It loads three web fonts (Pretendard from jsDelivr; Space Grotesk and IBM Plex Mono from Google Fonts) and falls back to the phone's own fonts. |
+| `audio/*.mp3` | 95 clips of a synthetic voice reading standard Korean: 40 letters (one example word each), 7 batchim, 48 phrases. |
+| `audio/index.json` | What each clip says (id → file, text, romanization, English). |
+| `downloads/*.apkg` | Anki decks for Vol. 2 (371 cards) and Vol. 3 (354 cards). |
 
 If a browser cannot play an mp3, the page falls back to the device's Korean speech voice.
 
-## How it is made
+## How it stays the same as the book
 
-Everything is generated from one source of truth in `side-income/book-01/`:
-
-```bash
-python3 gen_audio.py        # records the mp3 set (speech command, ko-kr-assistant-3)
-python3 build_webapp.py     # writes webapp/index.html
-bash  deploy_pages.sh       # copies webapp/* here and pushes
-```
-
-The stroke diagrams on the site are drawn from the same vector coordinates as the
-stroke-order arrows in the printed book, so a letter can never look different in the
-two places.
+Letters, phrases, signs and stroke coordinates come from the manuscript of the printed book.
+They sit on one line of `index.html` (`const DATA = …`), which a script writes from the manuscript,
+so do not edit that line by hand. The script and the checks that compare this site with the
+printed PDF are kept with the book files, not in this repository.
 
 ## License
 

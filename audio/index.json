@@ -285,7 +285,7 @@
   "ch": "ㅉ",
   "text": "짜장",
   "rom": "jja-jang",
-  "en": "black-bean noodles",
+  "en": "black-bean sauce",
   "file": "audio/l29.mp3",
   "seconds": 1
  },
@@ -414,7 +414,7 @@
   "kind": "phrase",
   "station": 5,
   "text": "따뜻한 거 주세요",
-  "rom": "tta-tteut-han geo ju-se-yo",
+  "rom": "tta-tteu-tan geo ju-se-yo",
   "en": "A hot one, please",
   "file": "audio/p02.mp3",
   "seconds": 1
@@ -545,7 +545,7 @@
   "station": 6,
   "text": "2호선 타세요",
   "rom": "i-ho-seon ta-se-yo",
-  "en": "Take line 2",
+  "en": "Take Line 2",
   "file": "audio/p15.mp3",
   "seconds": 1
  },
@@ -613,9 +613,9 @@
   "id": "P22",
   "kind": "phrase",
   "station": 6,
-  "text": "이거 몇 정거장이에요?",
-  "rom": "i-geo myeot jeong-geo-jang-i-e-yo?",
-  "en": "How many stops is it?",
+  "text": "여기서 몇 정거장이에요?",
+  "rom": "yeo-gi-seo myeot jeong-geo-jang-i-e-yo?",
+  "en": "How many stops from here?",
   "file": "audio/p22.mp3",
   "seconds": 1
  },
@@ -624,7 +624,7 @@
   "kind": "phrase",
   "station": 6,
   "text": "지하철역이 가까워요?",
-  "rom": "ji-ha-cheol-yeo-gi ga-kka-wo-yo?",
+  "rom": "ji-ha-cheol-lyeo-gi ga-kka-wo-yo?",
   "en": "Is the subway station close?",
   "file": "audio/p23.mp3",
   "seconds": 1
@@ -694,7 +694,7 @@
   "kind": "phrase",
   "station": 7,
   "text": "계산은 어디서 해요?",
-  "rom": "gye-san-eun eo-di-seo hae-yo?",
+  "rom": "gye-sa-neun eo-di-seo hae-yo?",
   "en": "Where do I pay?",
   "file": "audio/p30.mp3",
   "seconds": 1
@@ -704,7 +704,7 @@
   "kind": "phrase",
   "station": 7,
   "text": "현금만 돼요?",
-  "rom": "hyeon-geum-man doe-yo?",
+  "rom": "hyeon-geum-man dwae-yo?",
   "en": "Cash only?",
   "file": "audio/p31.mp3",
   "seconds": 1
@@ -743,9 +743,9 @@
   "id": "P35",
   "kind": "phrase",
   "station": 7,
-  "text": "포장해 주세요",
-  "rom": "po-jang-hae ju-se-yo",
-  "en": "Wrap it to go, please",
+  "text": "매운 거 못 먹어요",
+  "rom": "mae-un geo mon meo-geo-yo",
+  "en": "I can't eat spicy food",
   "file": "audio/p35.mp3",
   "seconds": 1
  },
@@ -825,7 +825,7 @@
   "station": 8,
   "text": "다른 색 있어요?",
   "rom": "da-reun saek i-sseo-yo?",
-  "en": "Do you have another colour?",
+  "en": "Do you have another color?",
   "file": "audio/p43.mp3",
   "seconds": 1
  },
@@ -863,9 +863,9 @@
   "id": "P47",
   "kind": "phrase",
   "station": 8,
-  "text": "포장해 주세요",
-  "rom": "po-jang-hae ju-se-yo",
-  "en": "Please wrap it",
+  "text": "천천히 말해 주세요",
+  "rom": "cheon-cheon-hi mal-hae ju-se-yo",
+  "en": "Please speak slowly",
   "file": "audio/p47.mp3",
   "seconds": 1
  },

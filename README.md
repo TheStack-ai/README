@@ -27,5 +27,6 @@ printed PDF are kept with the book files, not in this repository.
 
 ## License
 
-Text, letterforms and audio: © 2026 READ SEOUL STUDIO. The page is published so that
+Text and letterforms: © 2026 READ SEOUL STUDIO. The audio is machine-generated speech, made with
+Supertonic 3 by Supertone Inc. (OpenRAIL-M). The page is published so that
 buyers of the book can hear the pronunciation; it is not an open-source release.

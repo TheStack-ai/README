@@ -7,7 +7,7 @@
   "rom": "ga-bang",
   "en": "bag",
   "file": "audio/l01.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L02": {
   "id": "L02",
@@ -27,7 +27,7 @@
   "rom": "da-ri",
   "en": "bridge · leg",
   "file": "audio/l03.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L04": {
   "id": "L04",
@@ -47,7 +47,7 @@
   "rom": "mul",
   "en": "water",
   "file": "audio/l05.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L06": {
   "id": "L06",
@@ -57,7 +57,7 @@
   "rom": "ba-da",
   "en": "sea",
   "file": "audio/l06.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L07": {
   "id": "L07",
@@ -67,7 +67,7 @@
   "rom": "sa-ram",
   "en": "person",
   "file": "audio/l07.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L08": {
   "id": "L08",
@@ -77,7 +77,7 @@
   "rom": "yeok",
   "en": "station",
   "file": "audio/l08.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L09": {
   "id": "L09",
@@ -107,7 +107,7 @@
   "rom": "keo-pi",
   "en": "coffee",
   "file": "audio/l11.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L12": {
   "id": "L12",
@@ -117,7 +117,7 @@
   "rom": "ti-ket",
   "en": "ticket",
   "file": "audio/l12.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L13": {
   "id": "L13",
@@ -147,7 +147,7 @@
   "rom": "a-i",
   "en": "child",
   "file": "audio/l15.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L16": {
   "id": "L16",
@@ -197,7 +197,7 @@
   "rom": "yo-geum",
   "en": "fare · fee",
   "file": "audio/l20.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L21": {
   "id": "L21",
@@ -207,7 +207,7 @@
   "rom": "u-yu",
   "en": "milk",
   "file": "audio/l21.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L22": {
   "id": "L22",
@@ -217,7 +217,7 @@
   "rom": "hyu-ji",
   "en": "tissue · toilet paper",
   "file": "audio/l22.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L23": {
   "id": "L23",
@@ -237,7 +237,7 @@
   "rom": "i-reum",
   "en": "name",
   "file": "audio/l24.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L25": {
   "id": "L25",
@@ -247,7 +247,7 @@
   "rom": "kko-chi",
   "en": "skewer",
   "file": "audio/l25.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L26": {
   "id": "L26",
@@ -267,7 +267,7 @@
   "rom": "ppang",
   "en": "bread",
   "file": "audio/l27.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L28": {
   "id": "L28",
@@ -277,7 +277,7 @@
   "rom": "ssal",
   "en": "uncooked rice",
   "file": "audio/l28.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L29": {
   "id": "L29",
@@ -327,7 +327,7 @@
   "rom": "ye-yak",
   "en": "reservation",
   "file": "audio/l33.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L34": {
   "id": "L34",
@@ -357,7 +357,7 @@
   "rom": "hoe-sa",
   "en": "company",
   "file": "audio/l36.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L37": {
   "id": "L37",
@@ -367,7 +367,7 @@
   "rom": "won",
   "en": "the Korean currency",
   "file": "audio/l37.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "L38": {
   "id": "L38",
@@ -397,7 +397,7 @@
   "rom": "ui-sa",
   "en": "doctor",
   "file": "audio/l40.mp3",
-  "seconds": 0
+  "seconds": 1
  },
  "P01": {
   "id": "P01",
@@ -447,7 +447,7 @@
   "rom": "sa-i-jeu mwo i-sseo-yo?",
   "en": "What sizes do you have?",
   "file": "audio/p05.mp3",
-  "seconds": 2
+  "seconds": 1
  },
  "P06": {
   "id": "P06",
@@ -467,7 +467,7 @@
   "rom": "teom-beul-leo-e da-ma ju-se-yo",
   "en": "Could you put it in my tumbler?",
   "file": "audio/p07.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P08": {
   "id": "P08",
@@ -487,7 +487,7 @@
   "rom": "syat chu-ga-hae ju-se-yo",
   "en": "An extra shot, please",
   "file": "audio/p09.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P10": {
   "id": "P10",
@@ -567,7 +567,7 @@
   "rom": "da-eum yeo-ge-seo nae-ryeo-yo",
   "en": "I get off at the next station",
   "file": "audio/p17.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P18": {
   "id": "P18",
@@ -617,7 +617,7 @@
   "rom": "yeo-gi-seo myeot jeong-geo-jang-i-e-yo?",
   "en": "How many stops from here?",
   "file": "audio/p22.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P23": {
   "id": "P23",
@@ -627,7 +627,7 @@
   "rom": "ji-ha-cheol-lyeo-gi ga-kka-wo-yo?",
   "en": "Is the subway station close?",
   "file": "audio/p23.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P24": {
   "id": "P24",
@@ -647,7 +647,7 @@
   "rom": "tteok-bo-kki ha-na ju-se-yo",
   "en": "One tteokbokki, please",
   "file": "audio/p25.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P26": {
   "id": "P26",
@@ -657,7 +657,7 @@
   "rom": "deol maep-ge hae ju-se-yo",
   "en": "Less spicy, please",
   "file": "audio/p26.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P27": {
   "id": "P27",
@@ -667,7 +667,7 @@
   "rom": "an maep-ge hae ju-se-yo",
   "en": "Not spicy at all, please",
   "file": "audio/p27.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P28": {
   "id": "P28",
@@ -697,7 +697,7 @@
   "rom": "gye-sa-neun eo-di-seo hae-yo?",
   "en": "Where do I pay?",
   "file": "audio/p30.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P31": {
   "id": "P31",
@@ -747,7 +747,7 @@
   "rom": "mae-un geo mon meo-geo-yo",
   "en": "I can't eat spicy food",
   "file": "audio/p35.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P36": {
   "id": "P36",
@@ -787,7 +787,7 @@
   "rom": "ka-deu-ro gyeol-je-hal-ge-yo",
   "en": "I'll pay by card",
   "file": "audio/p39.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P40": {
   "id": "P40",
@@ -807,7 +807,7 @@
   "rom": "i-geo i-beo-bwa-do dwae-yo?",
   "en": "May I try this on?",
   "file": "audio/p41.mp3",
-  "seconds": 2
+  "seconds": 1
  },
  "P42": {
   "id": "P42",
@@ -817,7 +817,7 @@
   "rom": "deo keun sa-i-jeu i-sseo-yo?",
   "en": "Do you have a bigger size?",
   "file": "audio/p42.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P43": {
   "id": "P43",
@@ -867,7 +867,7 @@
   "rom": "cheon-cheon-hi mal-hae ju-se-yo",
   "en": "Please speak slowly",
   "file": "audio/p47.mp3",
-  "seconds": 1
+  "seconds": 2
  },
  "P48": {
   "id": "P48",
@@ -887,7 +887,7 @@
   "rom": "guk-bap",
   "en": "soup with rice",
   "file": "audio/b01.mp3",
-  "seconds": 0,
+  "seconds": 1,
   "ok": true
  },
  "B02": {
@@ -942,7 +942,7 @@
   "rom": "mat-jip",
   "en": "famous eatery",
   "file": "audio/b06.mp3",
-  "seconds": 0,
+  "seconds": 1,
   "ok": true
  },
  "B07": {

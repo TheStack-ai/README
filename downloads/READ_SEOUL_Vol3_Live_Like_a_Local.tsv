@@ -1,0 +1,355 @@
+Tag	Korean	Sound	English	Note
+Ch01_Cafe	아아		Iced Americano	Short for 아이스 아메리카노. The drink you will see most.
+Ch01_Cafe	따아		Hot Americano	Short for 따뜻한 아메리카노. Order when you want a warm mug.
+Ch01_Cafe	얼죽아	[얼주가]	Iced-coffee-or-die	For people who drink iced coffee even in the snow.
+Ch01_Cafe	에스프레소		Espresso	Standing espresso bars are popular in Hannam and Seongsu.
+Ch01_Cafe	카페라떼		Caffè Latte	Unsweetened unless stated. Dictionaries spell latte 라테.
+Ch01_Cafe	플랫 화이트	[플래톼이트]	Flat White	Smaller, stronger, less milk than a latte. Very common in indie spots.
+Ch01_Cafe	바닐라라떼		Vanilla Latte	Usually quite sweet. Ask for 덜 달게 if you want it less sweet.
+Ch01_Cafe	돌체라떼		Condensed Milk Latte	Also called 연유라떼. Rich, very sweet, dessert-like.
+Ch01_Cafe	카라멜마키아토		Caramel Macchiato	Caramel over sweet milk and espresso. Dictionaries spell caramel 캐러멜.
+Ch01_Cafe	카페모카		Caffè Mocha	Espresso + chocolate syrup + milk. Whipped cream optional.
+Ch01_Cafe	콜드브루		Cold Brew	Smooth, low-acid. Often served iced only.
+Ch01_Cafe	아인슈페너		Einspänner	Dark coffee topped with thick, cold sweet cream.
+Ch01_Cafe	아샷추	[아샫추]	Iced tea + espresso shot	Peach iced tea with a shot of espresso. Surprisingly popular.
+Ch01_Cafe	드립커피		Pour-over / Filter	Also written 핸드드립 or 브루잉. Takes 4–6 minutes to brew.
+Ch01_Cafe	산미 있는 원두	[산미 인는 원두]	Fruity / bright beans	Baristas may ask which beans you want: acidic or nutty.
+Ch01_Cafe	고소한 원두		Nutty / dark beans	Safe default if you dislike sour, citrusy coffee.
+Ch01_Cafe	디카페인		Decaf	Often a little extra. Some small cafés don't have it.
+Ch01_Cafe	흑임자라떼	[흐김자라떼]	Black Sesame Latte	Nutty, roasted, and lightly sweet. A popular Korean café drink.
+Ch01_Cafe	말차라떼		Matcha Latte	Often made with Jeju green tea. Watch for extra syrup.
+Ch01_Cafe	녹차라떼		Green Tea Latte	Slightly milder and sweeter than matcha (말차).
+Ch01_Cafe	미숫가루	[미수까루]	Roasted Grain Shake	Multi-grain powder blended with milk & honey. Filling and cozy.
+Ch01_Cafe	유자차		Yuja (Citron) Tea	Warm citrus marmalade tea. Great for winter or a sore throat.
+Ch01_Cafe	생강차		Ginger Tea	Spicy-sweet traditional tea, often with pine nuts or jujube.
+Ch01_Cafe	오미자차		Five-Flavor Berry Tea	Ruby-red, tart-sweet traditional tea. Refreshing over ice.
+Ch01_Cafe	자몽에이드		Grapefruit Ade	In Korea, 'ade' means sparkling fruit soda, not flat juice.
+Ch01_Cafe	레모네이드		Sparkling Lemonade	Tart house syrup + carbonated water over plenty of ice.
+Ch01_Cafe	밀크티		Milk Tea	Usually served chilled in a glass bottle at indie cafés.
+Ch01_Cafe	딸기라떼		Strawberry Milk Latte	No coffee. Crushed sweet strawberries with fresh milk.
+Ch01_Cafe	고구마라떼		Sweet Potato Latte	No coffee. Warm roasted sweet potato blended with milk.
+Ch01_Cafe	소금빵		Salt Bread (Shiopan)	Crisp butter-bottom roll topped with flaky sea salt.
+Ch01_Cafe	휘낭시에		Financier	Small caramelized almond cake. Pairs with filter coffee.
+Ch01_Cafe	크로플		Croffle	Croissant dough pressed in a waffle iron, often with brown cheese.
+Ch01_Cafe	약과	[약꽈]	Honey Cookie	Chewy traditional fried honey pastry, now served on cookies & cakes.
+Ch01_Cafe	빙수		Shaved Ice Dessert	Fine milk ice topped with red bean (팥) or mango, meant for sharing.
+Ch01_Cafe	덜 달게		Less sweet	Your go-to customization phrase. Works for almost any latte or ade.
+Ch01_Cafe	시럽 빼 주세요		No syrup, please	Useful for peach tea, vanilla, or caramel drinks.
+Ch01_Cafe	얼음 적게	[어름 적께]	Less ice	Korean iced drinks are often packed mostly with ice.
+Ch01_Cafe	얼음 많이	[어름 마니]	Extra ice	Useful on humid July afternoons walking around Hongdae.
+Ch01_Cafe	샷 추가	[샫 추가]	Add espresso shot	It costs a little extra.
+Ch01_Cafe	연하게		Light / weak (1 shot)	Ask for 연하게 if double-shot americano feels too strong.
+Ch01_Cafe	오트밀크 변경		Swap to oat milk	It costs a little extra. Many cafés have it.
+Ch01_Cafe	두유 변경		Swap to soy milk	Common vegan/dairy-free swap at franchises and indie spots.
+Ch01_Cafe	저지방 우유		Low-fat milk	Available at most chains like Starbucks, Mega, and Paul Bassett.
+Ch01_Cafe	매장 (드시고 가세요?)		For here (dining in)	Served in a mug or glass. Seated guests can't get a single-use plastic cup.
+Ch01_Cafe	포장 / 테이크아웃	[포장 / 테이크아욷]	To go (takeaway)	Say '포장이요' for a disposable cup.
+Ch01_Cafe	텀블러 할인	[텀블러 하린]	Reusable cup discount	Bring your own cup and many cafés take a little off the price.
+Ch01_Cafe	빨대	[빨때]	Straw	Take one from the self-serve bar (셀프 바). Often paper or plant-based plastic (PLA).
+Ch01_Cafe	진동벨		Vibrating buzzer	Lights up & buzzes when ready. Return it when picking up.
+Ch01_Cafe	퇴식구	[퇴식꾸]	Tray return shelf	Drop off mugs, plates, and trays before walking out.
+Ch01_Cafe	웨이팅		Waitlist / Queue	Check if there's a tablet (CatchTable) outside the door first.
+Ch02_Solo	안녕하세요, 혼자예요. 식사 돼요?	[안녕하세요, 혼자예요. 식싸 돼요?]	Hi, it's just me. Can I eat here?	Best asked before sitting down, especially at BBQ or stew places during peak lunch (12:00–13:00).
+Ch02_Solo	혹시 1인분 주문 돼요?	[혹씨 이린분 주문 돼요?]	Can I order a 1-person serving?	If they say '2인분부터예요' (from 2 servings), use the next line below.
+Ch02_Solo	괜찮아요! 2인분 시킬게요!	[괜차나요! 이인분 시킬께요!]	That's fine. I'll order 2 servings!	One serving is often 150 to 200 g of raw meat, so two servings make a big but normal meal.
+Ch02_Solo	혼자 먹으려는데 포장 돼요?	[혼자 머그려는데 포장 돼요?]	I'm eating alone. Can I get this to go?	Good for fried chicken, dakgangjeong, or market pancakes (see p.41) to eat at your hotel or by the Han River (Hangang).
+Ch02_Solo	밥은 반 공기만 주세요.	[바븐 반 공기만 주세요.]	Just half a bowl of rice, please.	Saves room for meat and cuts down on food waste. Staff appreciate it.
+Ch02_Spice	안 맵게 해 주세요.	[안 맵께 해 주세요.]	Please make it not spicy.	Say it when you order, or when the food is too spicy.
+Ch02_Spice	이거 많이 매워요?	[이거 마니 매워요?]	Is this very spicy?	Say it when you order, or when the food is too spicy.
+Ch02_Spice	신라면보다 매워요?	[실라면보다 매워요?]	Is it spicier than Shin Ramyun?	Say it when you order, or when the food is too spicy.
+Ch02_Spice	청양고추 빼 주세요.		No hot green chilies, please.	Say it when you order, or when the food is too spicy.
+Ch02_Spice	우유나 쿨피스 있어요?	[우유나 쿨피스 이써요?]	Do you have milk or Coolpis (a sweet, milky fruit drink)? Milk helps more than water.	Say it when you order, or when the food is too spicy.
+Ch02_Spice	계란찜 하나 주세요.		One steamed egg, please. Soft, mild, and good for a burning mouth.	Say it when you order, or when the food is too spicy.
+Ch03_BBQ	삼겹살	[삼겹쌀]	Pork Belly	The standard cut. Thick strips of fat and meat, best grilled crisp.
+Ch03_BBQ	목살	[목쌀]	Pork Neck / Shoulder	Leaner, meatier, thicker steaks. Good if belly feels too fatty.
+Ch03_BBQ	항정살	[항정쌀]	Pork Jowl	Finely marbled with a firm, springy texture. Pricier than pork belly.
+Ch03_BBQ	가브리살		Pork Loin Cap	Tender and rich, cut from the top of the loin, next to the neck.
+Ch03_BBQ	갈매기살		Pork Skirt Meat	Not seagull. Lean, chewy, and good marinated in garlic soy.
+Ch03_BBQ	돼지갈비		Marinated Pork Ribs	Sweet soy-pear glaze. Grill after unmarinated cuts, as it burns fast.
+Ch03_BBQ	차돌박이	[차돌바기]	Thin Beef Brisket	Paper-thin, cooks in 5 seconds. Dip in tangy soy-onion or wrap with soybean paste.
+Ch03_BBQ	우삼겹		Thin Beef Belly	Rich, fast-cooking, slightly sweeter fat than brisket. Good starter.
+Ch03_BBQ	소갈비 / 꽃등심	[소갈비 / 꼳뜽심]	Beef Ribs / Ribeye	The most expensive cuts. 한우 means Korean beef. Try the first piece with only salt.
+Ch03_BBQ	껍데기	[껍떼기]	Pork Skin	Chewy and rich in collagen. Grill crisp and dip in roasted soybean powder (콩가루).
+Ch03_BBQ	쌈장		Thick savory-sweet paste (doenjang + gochujang + garlic)	
+Ch03_BBQ	기름장		Sesame oil + coarse salt	Standard for pork belly & beef.
+Ch03_BBQ	멜젓	[멜젇]	Warm Jeju fermented anchovy sauce bubbling on the grill	
+Ch03_BBQ	와사비		Fresh grated wasabi, a common pairing for thick pork in Seoul	
+Ch03_BBQ	파절이	[파저리]	Shredded scallions tossed in tangy chili-vinegar dressing	
+Ch03_BBQ	명이나물		Pickled wild garlic leaf	Wrap with fatty pork to cut richness.
+Ch03_BBQ	된장찌개 + 공깃밥	[된장찌개 + 공기빱]	Fermented soybean stew + rice	The usual way to finish.
+Ch03_BBQ	물냉면 / 비빔냉면	[물랭면 / 비빔냉면]	Cold buckwheat noodles (broth or spicy) that cut pork richness	
+Ch03_BBQ	계란찜		Fluffy steamed egg in a hot clay pot	Also good mid-meal.
+Ch03_BBQ	볶음밥	[보끔밥]	Fried rice cooked on the grill pan with meat drippings, kimchi, and seaweed	
+Ch03_BBQ	삼겹살 2인분, 목살 1인분 주세요.	[삼겹쌀 이인분, 목쌀 이린분 주세요.]	2 pork belly and 1 pork neck, please.	Say it at a Korean BBQ table.
+Ch03_BBQ	구워 주시는 건가요, 제가 구우면 되나요?		Do you grill it, or should I?	Say it at a Korean BBQ table.
+Ch03_BBQ	저기요, 불판 좀 갈아 주세요.	[저기요, 불판 좀 가라 주세요.]	Excuse me, please change the grill grate.	Say it at a Korean BBQ table.
+Ch03_BBQ	상추랑 마늘 조금만 더 주세요.		A little more lettuce and garlic, please.	Say it at a Korean BBQ table.
+Ch03_BBQ	이제 식사할게요. 된장찌개랑 공깃밥 하나요!	[이제 식싸할께요. 된장찌개랑 공기빠파나요!]	We're ready for the meal: 1 doenjang-jjigae and rice!	Say it at a Korean BBQ table.
+Ch03_BBQ	불 좀 줄여 주세요.	[불 좀 주려 주세요.]	Please lower the heat.	Say it at a Korean BBQ table.
+Ch03_Gukbap	돼지국밥	[돼지국빱]	Pork Bone Rice Soup	Milky, comforting Busan-style soup. Season at the table with salted shrimp and chives.
+Ch03_Gukbap	순댓국	[순대꾹]	Blood Sausage Soup	Rich broth with Korean glass-noodle sausage & pork. Add 들깻가루 [들깨까루] (perilla powder).
+Ch03_Gukbap	설렁탕		Ox Bone Soup	Slow-cooked beef bones, thin slices of beef, and thin noodles. It comes without salt, so you add it.
+Ch03_Gukbap	곰탕		Clear Beef Brisket Soup	Slightly clearer, deeper meaty broth than seolleongtang. Usually lightly seasoned.
+Ch03_Gukbap	뼈해장국	[뼈해장꾹]	Pork Spine Hangover Soup	Spicy, hearty soup with pork & dried cabbage (우거지). Easy solo.
+Ch03_Gukbap	콩나물국밥	[콩나물국빱]	Bean Sprout Rice Soup	Light, crisp, garlicky Jeonju hangover soup. It often comes with a soft-cooked egg (수란).
+Ch03_Gukbap	김치찌개		Kimchi Stew	Aged sour kimchi + pork or tuna + tofu. Tangy, spicy, hearty.
+Ch03_Gukbap	순두부찌개		Soft Tofu Stew	Silky unpressed tofu, seafood or pork, spicy broth + raw egg cracked inside.
+Ch03_Gukbap	제육볶음 백반	[제육뽀끔 백빤]	Spicy Pork Set Meal	Sweet-spicy stir-fried pork + rice + daily soup + 5–7 rotating banchan.
+Ch03_Gukbap	백반 / 가정식	[백빤 / 가정식]	Korean Home-Style Set	Rice + soup + daily rotating side dishes. Good at a 기사식당 (drivers' diner).
+Ch03_Gukbap	특으로 주세요 / 보통으로 주세요.	[트그로 주세요 / 보통으로 주세요.]	Large (extra meat) / Regular, please.	Say it when you order gukbap.
+Ch03_Gukbap	순대만 주세요.		Only sausage, please (without the organ meats).	Say it when you order gukbap.
+Ch03_Gukbap	고기만 주세요.		Only pork slices, please (no sausage/offal).	Say it when you order gukbap.
+Ch03_Gukbap	다진 양념(다대기) 빼 주세요.		Please leave out the spicy chili paste.	Say it when you order gukbap.
+Ch03_Gukbap	파 많이 주세요.	[파 마니 주세요.]	Lots of green onions, please.	Say it when you order gukbap.
+Ch03_Gukbap	밥 따로 주세요 (따로국밥).	[밥 따로 주세요 (따로국빱).]	Please serve the rice on the side (not already inside).	Say it when you order gukbap.
+Ch03_Pocha	소주 (참이슬 / 처음처럼 / 새로)	[소주 (차미슬 / 처음처럼 / 새로)]	Soju, about 16%	Clear and a little sweet, in a small green or clear bottle. Shared from the bottle, poured into tiny glasses.
+Ch03_Pocha	맥주 (카스 / 테라 / 켈리)	[맥쭈 (카스 / 테라 / 켈리)]	Beer, about 4.5%	Light, crisp Korean lagers. They go well with fried chicken and spicy food.
+Ch03_Pocha	소맥 (소주 + 맥주)	[소맥 (소주 + 맥쭈)]	Soju and beer, mixed	A shot of soju in a glass of beer. It tastes lighter than it is, so go slowly.
+Ch03_Pocha	생맥주 (500cc / 300cc)	[생맥쭈]	Draft beer	Ask for '생맥 오백 하나요!' [생매고배카나요!] for a classic 500ml chilled mug.
+Ch03_Pocha	막걸리 (장수 / 느린마을)	[막껄리 (장수 / 느린마을)]	Cloudy rice wine, about 6%	Unfiltered milky sparkling rice wine. Swirl gently; do not shake. Pairs with pancakes.
+Ch03_Pocha	하이볼 / 무알코올		Highball / alcohol-free	Whisky and yuja (yuzu) highballs are common. Don't drink? Ask '무알코올 맥주 있어요?' [무알코올 맥쭈 이써요?] or '사이다 주세요!'
+Ch03_Pocha	후라이드 / 양념 / 반반		Crispy fried, sweet-spicy glazed, or half-and-half (order 반반 to try both)	
+Ch03_Pocha	순살 / 뼈		Boneless vs. bone-in	Check when ordering chicken.
+Ch03_Pocha	간장치킨 / 마늘치킨		Savory soy-garlic glaze, non-spicy and very crisp	
+Ch03_Pocha	해물파전 / 김치전		Crisp seafood scallion or kimchi pancake	A common choice on rainy days.
+Ch03_Pocha	계란말이	[계란마리]	Large rolled Korean omelet with ketchup and scallions	Good for sharing.
+Ch03_Pocha	오뎅탕 / 어묵탕		Hot fishcake skewer soup in radish broth	Affordable and filling.
+Ch03_Pocha	두부김치		Warm boiled tofu slices beside stir-fried pork and sour kimchi	
+Ch03_Pocha	먹태 / 노가리		Crisp grilled dried pollack with mayo-soy-chili dip	Popular in Euljiro beer alleys.
+Ch03_Pocha	닭발 / 곰장어 (꼼장어)	[닥빨 / 곰장어 (꼼장어)]	Spicy chicken feet / grilled hagfish	Adventurous late-night dishes.
+Ch03_Pocha	치킨무		Pickled radish cubes served at no charge with fried chicken, with free refills	
+Ch03_Market	빈대떡		Mung Bean Pancake	Thick, crisp golden pancake fried in generous oil.
+Ch03_Market	고기완자		Pork Meat Patty	Usually sold at the same stall as bindaetteok. Savory and juicy.
+Ch03_Market	꼬마김밥	[꼬마김빱]	Mini Kimbap	Small rice rolls dipped in sharp mustard-soy sauce.
+Ch03_Market	육회	[유쾨]	Raw Beef	Chilled raw beef tossed in sesame oil, topped with crisp Asian pear and raw egg yolk.
+Ch03_Market	칼국수	[칼국쑤]	Knife-Cut Noodles	Hand-cut wheat noodles in hot anchovy broth, often served with mandu.
+Ch03_Market	찹쌀꽈배기		Twisted Rice Donut	Hot, chewy glutinous-rice donut rolled in cinnamon sugar.
+Ch03_Market	호떡		Sweet Stuffed Pancake	Griddle-fried dough with very hot brown sugar, cinnamon & crushed nuts. Wait 1 min.
+Ch03_Market	떡볶이	[떡뽀끼]	Spicy Rice Cakes	Chewy cylinder rice cakes simmered in sweet-spicy gochujang sauce.
+Ch03_Market	순대		Korean Blood Sausage	Steamed sausage of glass noodles and pig's blood. The seller asks 내장 드려요? (Do you want organ meat too?)
+Ch03_Market	튀김		Assorted Fried Snacks	Squid (오징어), seaweed roll (김말이), sweet potato (고구마). Dip in tteokbokki sauce.
+Ch03_Market	어묵 (오뎅)		Fishcake Skewers	Eat it standing up, ask for a cup of the hot broth, and pay by the number of sticks.
+Ch03_Market	떡튀순		Three-Dish Combo	Short for 떡볶이 + 튀김 + 순대. Ask for '떡튀순 세트!'
+Ch03_Market	내장 주세요 / 내장 빼 주세요!		With organ meats (liver/lung) / Only sausage, please!	Say it at a market or snack stall.
+Ch03_Market	여기서 먹을게요 / 포장해 주세요.	[여기서 머글께요 / 포장해 주세요.]	Eating here on the bench / To go, please.	Say it at a market or snack stall.
+Ch03_Market	카드 돼요? 현금만 돼요?		Do you take card? Cash only?	Say it at a market or snack stall.
+Ch03_Market	국물 좀 마셔도 돼요?	[궁물 좀 마셔도 돼요?]	May I have some of the hot broth?	Say it at a market or snack stall.
+Ch03_Market	1인분만 돼요? / 반만 주세요.	[이린분만 돼요? / 반만 주세요.]	Just 1 serving? / Just half, please. (Good for sampling multiple stalls.)	Say it at a market or snack stall.
+Ch03_Market	이거 얼마예요?		How much is this? Check the posted sign price first.	Say it at a market or snack stall.
+Ch04_CVS	1+1		Buy one, get one free	Bring both items to the counter yourself.
+Ch04_CVS	2+1		Buy two, get one free	Bring all three. You can mix flavors when the tag says 교차 가능.
+Ch04_CVS	증정		Free gift	Buy one item and get a different one free. The tag shows which.
+Ch04_CVS	교차 가능		Mix and match	Different flavors count toward the same 1+1 or 2+1 deal.
+Ch04_CVS	PB 상품		Store brand	Made for that chain, and often cheaper than the famous brand.
+Ch04_CVS	봉투		Bag	Bags cost a little extra. If you have your own, say 아니요, 괜찮아요 [아니요, 괜차나요].
+Ch04_CVS	이거 데워 주실 수 있어요?	[이거 데워 주실 쑤 이써요?]	Can you heat this up? (Or point to the microwave.)	Say it at a convenience store register.
+Ch04_CVS	젓가락 / 숟가락 / 빨대 주세요.	[저까락 / 숟까락 / 빨때 주세요.]	Chopsticks / spoon / straw, please.	Say it at a convenience store register.
+Ch04_CVS	티머니 충전해 주세요. 만 원이요.	[티머니 충전해 주세요. 마눠니요.]	Please add KRW 10,000 to my T-money. (Bring cash.)	Say it at a convenience store register.
+Ch04_CVS	봉투 하나 주세요.		One bag, please.	Say it at a convenience store register.
+Ch04_OliveYoung	기획세트	[기획쎄트]	Value set	A full-size product with extras such as a refill or travel sizes. Compare it with the single item before you choose.
+Ch04_OliveYoung	1+1 / 더블기획		Double pack	Two full-size products sold together.
+Ch04_OliveYoung	올영 단독	[올령 단독]	Only at Olive Young	A set or shade that other shops don't sell.
+Ch04_OliveYoung	올영세일	[올령세일]	Season sale	Usually held in March, June, September, and December.
+Ch04_OliveYoung	어워즈 1위		Award winner	First place in its category in Olive Young's yearly awards.
+Ch04_OliveYoung	민감성	[민감썽]	Sensitive skin	Gentle, minimal fragrance. Great if you react easily.
+Ch04_OliveYoung	건성 / 속건조	[건성 / 속껀조]	Dry / dehydrated inside	Look for hyaluronic acid (히알루론산) & ceramides.
+Ch04_OliveYoung	지성 / 수부지		Oily / oily-yet-dehydrated	Lightweight gel creams & watery toners.
+Ch04_OliveYoung	복합성	[보캅썽]	Combination skin	Balanced hydration for T-zone + dry cheeks.
+Ch04_OliveYoung	수분 / 보습		Hydrating / Moisturizing	수분 = water-based light hydration; 보습 = richer barrier moisture.
+Ch04_OliveYoung	진정 (시카/어성초)		Soothing / Calming	Cica (centella) or heartleaf for redness & irritation.
+Ch04_OliveYoung	트러블 / 여드름성	[트러블 / 여드름썽]	Acne / Blemish-prone	Look for spot patches (트러블 패치) & non-comedogenic formulas.
+Ch04_OliveYoung	미백 / 톤업	[미백 / 토넙]	Brightening / Tone-up	Not bleach. Means fading dullness and dark spots (niacinamide or vitamin C).
+Ch04_OliveYoung	주름 개선 / 탄력	[주름 개선 / 탈력]	Anti-aging / Firming	Peptides, retinol, PDRN, collagen.
+Ch04_OliveYoung	약산성	[약싼성]	Low-pH / Weakly acidic	Gentle cleanser (~pH 5.5) that doesn't strip your skin.
+Ch04_OliveYoung	저자극 / 무향		Low-irritation / Fragrance-free	Made for skin and noses that react easily.
+Ch04_OliveYoung	자외선 차단 / 선크림		Sunscreen	Look for SPF 50+ PA++++. Korean sunscreens often feel light like lotion.
+Ch04_Shopping	택스 리펀드 되나요? 여권 여기 있어요.	[택쓰 리펀드 되나요? 여꿘 여기 이써요.]	Do you do tax refunds? Here's my passport.	Say it when you shop.
+Ch04_Shopping	이거 민감성 피부에도 괜찮아요?	[이거 민감썽 피부에도 괜차나요?]	Is this okay for sensitive skin too?	Say it when you shop.
+Ch04_Shopping	제일 잘 나가는 게 뭐예요?	[제일 잘 라가는 게 뭐예요?]	What's your bestseller?	Say it when you shop.
+Ch04_Shopping	이거 새 상품 있어요?	[이거 새 상품 이써요?]	Do you have a brand-new (unopened) one?	Say it when you shop.
+Ch04_Shopping	입어 봐도 돼요? / 피팅룸 어디예요?	[이버 봐도 돼요? / 피팅룸 어디예요?]	May I try this on? / Where's the fitting room?	Say it when you shop.
+Ch04_Shopping	조금 더 큰 / 작은 사이즈 있어요?	[조금 더 큰 / 자근 사이즈 이써요?]	Do you have a slightly bigger / smaller size?	Say it when you shop.
+Ch04_Pharmacy	감기약		Cold medicine	Say which kind: 코감기 (runny nose), 목감기 [목깜기] (sore throat), 몸살 (aches and chills).
+Ch04_Pharmacy	두통약 / 진통제	[두통냑 / 진통제]	Painkiller	Ask which one is inside: 아세트아미노펜 (acetaminophen, paracetamol) or 이부프로펜 (ibuprofen).
+Ch04_Pharmacy	소화제		For indigestion	For a heavy, too-full stomach.
+Ch04_Pharmacy	지사제		For diarrhea	See a doctor instead if there is blood or a high fever.
+Ch04_Pharmacy	숙취해소제		Hangover drink	Sold as a drink or jelly. It is food, not medicine, and it does not let you drink more.
+Ch04_Pharmacy	파스		Pain-relief patch	For sore muscles. Don't put it on broken skin.
+Ch04_Pharmacy	알레르기약		Allergy medicine	Some kinds make you sleepy. Say 졸리지 않은 걸로 주세요 [졸리지 아는 걸로 주세요] for a less drowsy one.
+Ch04_Pharmacy	멀미약		For motion sickness	Can make you sleepy or dry your mouth.
+Ch04_Pharmacy	인공눈물		Artificial tears	Drops for dry eyes, often in single-use tubes.
+Ch04_Pharmacy	연고		Ointment	Some have antibiotics and some have steroids. Show the pharmacist the skin problem.
+Ch04_Pharmacy	벌레 물린 데 바르는 약	[벌레 물린 데 바르는 냑]	For insect bites	Shorter to say: 모기 물렸어요 [모기 물려써요] (I have a mosquito bite).
+Ch04_Pharmacy	밴드 / 습윤밴드	[밴드 / 스뷴밴드]	Bandage / blister patch	습윤밴드 is a thick patch that keeps a blister moist and covered.
+Ch04_Pharmacy	1일 3회	[이릴 삼회]	3 times a day	Printed on Korean medicine packets.
+Ch04_Pharmacy	1회 2정	[일회 이정]	2 tablets each time	Printed on Korean medicine packets.
+Ch04_Pharmacy	식후 30분	[시쿠 삼십뿐]	30 minutes after a meal	Printed on Korean medicine packets.
+Ch04_Pharmacy	식전	[식쩐]	Before a meal	Printed on Korean medicine packets.
+Ch04_Pharmacy	취침 전		Before bed	Printed on Korean medicine packets.
+Ch04_Pharmacy	졸음 주의	[조름 주이]	May cause drowsiness. Don't drive.	Printed on Korean medicine packets.
+Ch04_Pharmacy	복용	[보굥]	Take by mouth.	Printed on Korean medicine packets.
+Ch04_Pharmacy	외용		For external use only. Don't swallow it.	Printed on Korean medicine packets.
+Ch05_Transit	출구		Exit	Check your exit number before you go up. A big station can have more than ten.
+Ch05_Transit	타는 곳	[타는 곧]	Platform	
+Ch05_Transit	나가는 곳	[나가는 곧]	Way out, toward the gates	
+Ch05_Transit	갈아타는 곳	[가라타는 곧]	Transfer to another line	환승 means the same thing.
+Ch05_Transit	강남 방면		Toward Gangnam	방면 marks the direction of the train.
+Ch05_Transit	첫차 / 막차	[첟차 / 막차]	First train / last train	
+Ch05_Transit	빠른환승		Fast transfer	5-2 means car 5, door 2: the door closest to the stairs you need.
+Ch05_Transit	내리는 문		The side where doors open: 오른쪽 (right) or 왼쪽 (left)	
+Ch05_Transit	잠시만요, 내릴게요!	[잠시마뇨, 내릴께요!]	Excuse me, I'm getting off! (On a full bus or train.)	Say it on a bus.
+Ch05_Transit	이 버스 명동 가요?		Does this bus go to Myeongdong?	Say it on a bus.
+Ch05_Transit	기사님, 문 좀 열어 주세요!	[기사님, 문 좀 여러 주세요!]	Driver, please open the door!	Say it on a bus.
+Ch05_Transit	이 주소로 가 주세요.		Please go to this address. (Show the Korean address.)	Say it in a taxi.
+Ch05_Transit	여기서 내려 주세요.		Please let me out here.	Say it in a taxi.
+Ch05_Transit	조금만 더 앞으로 가 주세요.	[조금만 더 아프로 가 주세요.]	A little farther, please.	Say it in a taxi.
+Ch05_Transit	카드 돼요?		Can I pay by card?	Say it in a taxi.
+Ch05_Transit	트렁크 좀 열어 주세요.	[트렁크 좀 여러 주세요.]	Please open the trunk.	Say it in a taxi.
+Ch05_Transit	영수증 주세요.		A receipt, please. (It helps if you leave something in the car.)	Say it in a taxi.
+Ch05_NaverMap	길찾기	[길찯끼]	Directions	The big blue arrow button. Tap to route from A to B.
+Ch05_NaverMap	출발 / 도착		Start / Destination	Set 출발 = origin, 도착 = where you want to go.
+Ch05_NaverMap	대중교통		Public Transit	Bus + subway icon. Shows exact transfer times & fares.
+Ch05_NaverMap	도보		Walking	The walking-person icon. Google Maps may not give full walking directions in Korea.
+Ch05_NaverMap	저장		Save / Star	Bookmark cafés and restaurants into custom folders (color pins).
+Ch05_NaverMap	방문자 리뷰		Visitor Reviews	Many come from people who showed a receipt. Look at the photos of the menu too.
+Ch05_NaverMap	영업시간 / 브레이크타임	[영업씨간 / 브레이크타임]	Hours / Break Time	Many restaurants close 15:00–17:00 ('브레이크타임'). Check first.
+Ch05_NaverMap	내 위치		My Location	Crosshair icon. Snaps the map back to your blue GPS dot.
+Ch05_NaverMap	거리뷰		Street View	Pin/camera icon. Preview the exact alley doorway before you walk.
+Ch06_Slang	ㅇㅇ	[응응]	응응 — Yeah / Yep	Casual 'yes' for close friends only. Do not text your boss ㅇㅇ.
+Ch06_Slang	ㄴㄴ	[노노]	노노 — Nope / Nah	Quick casual 'no'. Often paired with ㅋㅋ: 'ㄴㄴ 괜찮아 ㅋㅋ'.
+Ch06_Slang	ㄱㅅ	[감사]	감사 — Thanks	Very short thanks among friends. Polite version: '감사합니다' [감사함니다].
+Ch06_Slang	ㅈㅅ	[죄송]	죄송 — Sorry / My bad	Very casual. Use only for minor mistakes with close friends.
+Ch06_Slang	ㅎㅇ	[하이]	하이 — Hi / Hey	Older slang, short for 'Hi'. Rare in KakaoTalk today; use '안녕' with close friends.
+Ch06_Slang	ㅂㅇ / ㅂㅂ	[바이 / 바이바이]	바이 / 바이바이 — Bye	A quick goodbye between close friends. You can also write '이따 봐~' (see you later).
+Ch06_Slang	ㅇㅈ	[인정]	인정 — Facts / I agree	Short for '인정' (admit or agree). '여기 진짜 맛있어' → 'ㅇㅈ'.
+Ch06_Slang	ㄹㅇ	[레알]	레알 — For real / Fr	From Spanish/English 'real'. 'ㄹㅇ?' = 'Seriously?'
+Ch06_Slang	ㄱㅊ	[괜차나]	괜찮아 — It's fine / No worries	Short for '괜찮아'. '늦어도 돼?' → '응 ㄱㅊ'. In speech, say the full '괜찮아'.
+Ch06_Slang	ㅇㅋ	[오케이]	오케이 — OK / Got it	Short for OK. Very common in group chats.
+Ch06_Slang	ㅁㄹ	[몰라]	몰라 — Idk / Beats me	Casual 'I don't know'. Add ㅋㅋ so it does not sound grumpy, and avoid just one ㅋ.
+Ch06_Slang	ㅎㄷㄷ	[후덜덜]	후덜덜 — Shaking / Whoa	Older slang for the sound of shivering, used online for surprising prices, crowds, or skill.
+Ch06_Slang	존맛탱 (JMT)	[존맏탱]	Really delicious	Caution: '존-' comes from crude slang. Close friends only, never elders, coworkers, or strangers. Safe polite form: '진짜 맛있어요' [진짜 마시써요].
+Ch06_Slang	분좋카	[분조카]	Nice-vibe café	Short for '분위기 좋은 카페'. Try searching '#성수분좋카' on Instagram.
+Ch06_Slang	내돈내산		Bought with my own money	Not a sponsored ad. Look for this tag on honest Korean reviews.
+Ch06_Slang	꿀팁		Sweet tip / Useful tip	A practical shortcut or handy travel tip.
+Ch06_Slang	혼밥 / 혼술		Eating / drinking alone	'혼자' (alone) + '밥' (meal) or '술' (alcohol). Common everyday habit in Seoul.
+Ch06_Slang	불금		Fire Friday (TGIF)	Short for '불타는 금요일' (burning Friday night).
+Ch06_Slang	치맥		Chicken + Beer	치킨 + 맥주. A classic Hangang picnic combo.
+Ch06_Slang	맵찔이	[맵찌리]	Spice lightweight	Playful, casual self-deprecating slang. Say '저 맵찔이예요' with peers; in formal settings say '매운 걸 잘 못 먹어요' [매운 걸 잘 몬 머거요].
+Ch06_Slang	신상		New arrival / Release	New snack, café, or clothing release. 'CU 신상' = new CU item.
+Ch06_Slang	가성비		Good value for money	Solid quality at a fair price. '가성비 맛집' = good affordable food.
+Ch06_Slang	갓생	[갇쌩]	Disciplined, productive life	God + 인생 (life). Early mornings, gym, reading, good habits.
+Ch06_Slang	인싸 / 아싸		Insider / Outsider	Outgoing socializer vs. quiet homebody. Often used playfully.
+Ch06_Slang	꿀잼 / 노잼		Great fun / No fun	'Honey fun' vs. 'no fun'. '이 영화 꿀잼' = This movie is really fun.
+Ch06_Slang	갑분싸	[갑뿐싸]	Sudden awkward silence	Older slang, short for '갑자기 분위기 싸해짐'. Used when someone kills the mood.
+Ch06_Slang	현타		Reality-check slump	Casual slang from crude internet slang '현자타임', now used for a sudden post-fun reality check. Friends only, never formal.
+Ch06_Slang	소확행	[소화캥]	Small, certain happiness	A simple joy, like warm salt bread on a crisp autumn morning.
+Ch06_Slang	킹받다	[킹받따]	Playfully infuriating	Lightly annoyed in a funny way. Casual slang for friends only.
+Ch06_Slang	럭키비키		Lucky Vicky (upbeat optimism)	A meme that started with a K-pop star: reframing a bit of bad luck as good luck.
+Ch06_Slang	완전		Totally / Really	Everyday booster: '완전 맛있어' (Really good) or '완전 대박'.
+Ch06_Slang	대박		Awesome / Whoa / Big deal	Common reaction to something surprising or impressive.
+Ch06_Slang	헐		Whoa / No way	Spoken and texted often when surprised or mildly disappointed.
+Ch06_Slang	TMI	[티엠아이]	Fun trivia / Extra detail	In Korea, TMI means harmless trivia ('오늘 TMI: 아아 마셨어'), not gross.
+Ch06_Reviews	“분위기는 좋아요.”	[부뉘기는 조아요.]	Atmosphere is nice	Notice the '는' contrast particle. Often means a pretty room, while the food may be average.
+Ch06_Reviews	“직원분들이 친절해요.”	[지권분드리 친절해요.]	Staff are kind	If a 5-paragraph review praises only service and not '맛있어요', be cautious.
+Ch06_Reviews	“웨이팅할 정도는 아니에요.”	[웨이팅할 쩡도는 아니에요.]	Not worth waiting for	Fine if empty, often not worth a 45-minute line.
+Ch06_Reviews	“한 번쯤은 가 볼 만해요.”	[한 번쯔믄 가 볼 만해요.]	Worth going once	Often polite code for 'Nice to try once, though I may not come back.'
+Ch06_Reviews	“재방문은 글쎄요...”	[재방무는 글쎄요...]	Revisiting, hmm	Often a gentle 2-star verdict. The reviewer probably would not return.
+Ch06_Reviews	“사진 찍기 좋아요.”	[사진 찍끼 조아요.]	Great for taking photos	Often photogenic first, food second.
+Ch06_Reviews	“무난해요 / 평범해요.”		Inoffensive / ordinary	No complaints, no surprises. Often a safe fallback.
+Ch06_Reviews	“호불호가 갈릴 것 같아요.”	[호불호가 갈릴 껃 까타요.]	May divide opinions	Often a strong flavor: cilantro, fermented paste, or spice.
+Ch06_Reviews	“양이 조금 아쉬워요.”		Portion is a bit small	May taste good, but portions feel small.
+Ch06_Reviews	“간이 좀 세요 / 슴슴해요.”	[가니 좀 세요 / 슴슴해요.]	Salty/strong vs. subtle/mild	Not always bad. Pyongyang naengmyeon is often '슴슴해요'.
+Ch06_Reviews	“또간집 / N번째 방문!”		I went back again / Nth visit	Repeat visits often signal genuine satisfaction.
+Ch06_Reviews	“영수증 리뷰 / 이벤트 참여”	[영수증 리뷰 / 이벤트 차며]	Receipt review / promo entry	The writer may have received a drink or snack for posting. Read a few more reviews before deciding.
+Ch07_Konglish	사이다		Clear lemon-lime soda (Sprite/7UP style)	NOT 'Apple cider / hard cider'. Ask for '사이다' at K-BBQ and you get Chilsung Cider. In slang, '사이다' also describes a satisfying, refreshing comeback in a K-drama.
+Ch07_Konglish	서비스		On the house (free)	NOT 'Customer service / service charge'. When a server brings an extra steamed egg or soda saying '서비스예요!', smile and say '감사합니다' [감사함니다]. You will not be billed.
+Ch07_Konglish	원샷	[원샫]	Bottoms up / finish the glass	NOT 'A single shot of espresso or liquor'. Common at pochas. Do not feel pressured: smile and say '저는 조금만 마실게요' [저는 조금만 마실께요] (I'll just sip a little).
+Ch07_Konglish	호프 (호프집)	[호프 (호프찝)]	Casual draft-beer and chicken pub	NOT 'Hope'. From German 'Hof'. A neighborhood pub serving cold 500cc beer and fried snacks.
+Ch07_Konglish	슈크림		Vanilla custard cream (choux cream)	NOT 'Shoe cream'. From French 'choux à la crème'. You find it in 붕어빵 (fish-shaped pastries) and cream buns.
+Ch07_Konglish	모닝빵		Soft, slightly sweet mini dinner roll	NOT 'Breakfast-only bread'. Every bakery sells it by the bag. People eat it at any time of day, with jam or egg salad.
+Ch07_Konglish	미팅		Group blind date (e.g. 3 vs. 3)	NOT 'Business meeting'. A university staple. A work meeting is usually '회의', though offices also say 미팅 in context, so watch the setting for '미팅할래?'.
+Ch07_Konglish	소개팅		1-on-1 blind date set up by a friend	'소개' (introduce) + '미팅'. A common, respected way Korean adults meet partners.
+Ch07_Konglish	스킨십		Physical affection (holding hands, hugging)	NOT 'Skincare / dermatology'. 'Skin' + '-ship', as in 'friendship'. Ranges from friendly gestures (linking arms, shoulder pats) to romantic affection in dating, so always read the context.
+Ch07_Konglish	썸 (썸 타다)		The talking stage before dating	NOT 'Some / math sum'. From 'something' ('우리 요즘 썸 타는 사이야'). Mutual flirting before either person asks to date officially.
+Ch07_Konglish	센스		Tact, style, or sharp thoughtfulness	NOT 'Five senses / common sense'. '센스 있다' [센스 읻따] is a warm compliment, such as remembering a friend's favorite coffee or bringing a thoughtful gift.
+Ch07_Konglish	원룸	[월룸]	A compact studio apartment	NOT 'A 1-bedroom apartment'. Literally 'one room': bed, kitchen, and desk in one open space, plus a small bathroom.
+Ch07_Konglish	오피스텔		Modern residential/work studio building	NOT 'An office hotel'. Office + hotel. If you see one listed as a short stay, check the host's license first. Officetels cannot be registered as city homestays.
+Ch07_Konglish	아파트		High-rise apartment complex (owned or leased)	NOT 'Low-rise rental apartment'. Large groups of towers with their own parking, gardens, and gyms. It is also the name of a hit song.
+Ch07_Konglish	핸드폰		Smartphone / mobile phone	NOT 'Handheld landline phone'. From 'hand phone'. Also called '휴대폰' or '폰'. Everyone knows '아이폰' and '갤럭시'.
+Ch07_Konglish	노트북		Laptop computer	NOT 'Paper spiral notebook'. Ask a café '노트북 써도 돼요?' ('Can I use my laptop?'). A paper notebook is called '공책' or '노트'.
+Ch07_Konglish	에어컨		Air conditioner	NOT 'Air con (UK/AU short for AC)'. Say '에어컨 좀 틀어 주세요' [에어컨 좀 트러 주세요] (Please turn on the AC) or '조금 추워요' (A bit cold).
+Ch07_Konglish	컨디션		Your physical energy or health state	NOT 'Weather or hair conditioner'. '오늘 컨디션 어때요?' = 'How are you feeling today?'. It is also the name of a popular Korean hangover drink.
+Ch07_Konglish	아이쇼핑		Window shopping	NOT 'Shopping for eyewear'. Browsing with your eyes only. Say '그냥 구경하는 거예요' when a shop clerk asks if you need help.
+Ch07_Konglish	셀카		Selfie	Short for 'self camera'. '셀카봉' = selfie stick. '우리 셀카 찍자' [우리 셀카 찍짜] = Let's take a selfie.
+Ch07_Konglish	파이팅 / 화이팅!		You got this / good luck	NOT 'Let's fight / brawl'. A common cheer in Korea. Say it before an exam, a presentation, a marathon, or a tough Monday.
+Ch07_Konglish	멘붕		Mental breakdown (often lighthearted)	Older slang: '멘탈' (mental) + '붕괴' (collapse). Dropped your last slice of pizza? '아 완전 멘붕이야'.
+Ch07_Konglish	샤프		Mechanical pencil	NOT 'Sharp (blade or point)'. From the brand 'Ever-Sharp'. '샤프심' = mechanical pencil lead. Useful at Daiso or Kyobo Bookstore.
+Ch07_Konglish	아르바이트 (알바)		Part-time job	From German 'Arbeit' (work). '카페 알바' = part-time barista job. '알바생' = part-time worker.
+Ch08_Speech	안녕하세요 / 안녕하십니까	[안녕하세요 / 안녕하심니까]	Hello	Polite first, then formal. With close friends: 안녕!
+Ch08_Speech	고마워요 / 감사합니다	[고마워요 / 감사함니다]	Thank you	Polite first, then formal. With close friends: 고마워!
+Ch08_Speech	미안해요 / 죄송합니다	[미안해요 / 죄송함니다]	Sorry	Polite first, then formal. With close friends: 미안해!
+Ch08_Speech	네, 아니요 / 예, 아니요		Yes / No	Polite first, then formal. With close friends: 응 / 아니
+Ch08_Speech	괜찮아요 / 괜찮습니다	[괜차나요 / 괜찬씀니다]	It's okay	Polite first, then formal. With close friends: 괜찮아
+Ch08_Speech	알겠어요 / 알겠습니다	[알게써요 / 알겓씀니다]	I understand	Polite first, then formal. With close friends: 알겠어
+Ch08_Speech	맛있어요! / 맛있습니다	[마시써요! / 마싣씀니다]	Delicious	Polite first, then formal. With close friends: 맛있어!
+Ch08_Speech	많이 드세요 / 많이 드십시오	[마니 드세요 / 마니 드십씨오]	Please eat	Polite first, then formal. With close friends: 많이 먹어
+Ch08_Speech	수고하셨어요 / 수고하셨습니다	[수고하셔써요 / 수고하셛씀니다]	Good work	Polite first, then formal. With close friends: 수고했어
+Ch08_Speech	안녕히 계세요 / 안녕히 계십시오	[안녕히 계세요 / 안녕히 계십씨오]	Goodbye (to someone staying)	Polite first, then formal. With close friends: 잘 있어
+Ch08_Speech	안녕히 가세요 / 안녕히 가십시오	[안녕히 가세요 / 안녕히 가십씨오]	Goodbye (to someone leaving)	Polite first, then formal. With close friends: 잘 가!
+Ch08_Speech	내일 봬요 / 내일 뵙겠습니다	[내일 봬요 / 내일 뵙껟씀니다]	See you tomorrow	Polite first, then formal. With close friends: 내일 봐!
+Ch08_Culture	오빠		If you are female calling an older male	Older brother, close older male friend, or boyfriend. Wait until you are genuinely close; do not call a random waiter 오빠.
+Ch08_Culture	언니		If you are female calling an older female	Older sister or close older female friend. Warm and affectionate.
+Ch08_Culture	형		If you are male calling an older male	Older brother or close older male friend. Signals closeness and trust.
+Ch08_Culture	누나		If you are male calling an older female	Older sister or close older female friend.
+Ch08_Culture	눈치		NUNCHI: Reading the Room	The skill of sensing the unspoken mood, energy, and needs of people around you without anyone saying a word. Pouring water before a friend asks, stepping aside on a narrow escalator, or noticing a coworker is busy before pitching a party: that is sharp nunchi ('눈치가 빠르다').
+Ch08_Culture	정		JEONG: Deep, Quiet Warmth	Jeong is not loud romance or scripted customer-service smiles. It is the gruff Euljiro restaurant owner who rarely smiles, yet quietly slips two extra dumplings and a cold yogurt drink onto your table because you looked tired in the rain. It grows slowly through shared meals, rainy days, and small kindnesses.
+Ch08_Culture	빨리빨리		PPALLI-PPALLI: Hurry, Hurry	The fast pace of daily life in Korea. Deliveries arrive quickly, coffee is ready in a minute or two, and people press the elevator 'close' button as soon as they step inside. Some people are proud of it, and some make jokes about it.
+Ch08_Culture	회식		HOESIK: Team Dinner	A company dinner paid for on the corporate card ('법인카드'). Traditionally it meant K-BBQ, soju rounds, and karaoke late into the night to bond outside the office. Today, many younger Seoul teams prefer '점심 회식' (lunch hoesik) or wrap up by 9 PM.
+Ch08_Culture	답정너	[답쩡너]	DAPJEONGNEO: Answer Already Decided	Older casual slang for when someone asks a question as if they want honest advice, while already hoping for one specific reply. ('Does this haircut look terrible?' expects 'No, it looks great.') Friends only.
+Ch08_Culture	“밥 한번 먹자”	[바판번 먹짜]	‘LET’S EAT SOMETIME’: The Casual Goodbye	A common cultural surprise for visitors making Korean friends. Much like 'We should catch up sometime' in English, saying '밥 한번 먹자' (or '언제 커피 한잔해요') with no specific date or time is usually a warm goodbye, not a fixed calendar plan.
+Ch08_Culture	“생각해 볼게요.”	[생가캐 볼께요.]	I'll think about it	A soft way to say no. Often means 'Probably not.'
+Ch08_Culture	“좀 어려울 것 같아요.”	[좀 어려울 껃 까타요.]	It seems a bit difficult	A soft way to say no. Polite, firm 'Sorry, I cannot do that.'
+Ch08_Culture	“다음에 꼭 갈게요!”	[다으메 꼭 깔께요!]	I'll definitely go next time!	A soft way to say no. Soft decline for today's plan.
+Ch08_Culture	“시간이 되면 연락할게요.”	[시가니 되면 열라칼께요.]	I'll contact you if I have time	A soft way to say no. Often means 'I probably cannot make it.'
+Ch08_Culture	“아, 조금...” (trails off)		Ah, a little	A soft way to say no. Uncomfortable or gently disagreeing.
+Ch08_Culture	“일정 확인해 보고 말씀드릴게요.”	[일쩡 화긴해 보고 말씀드릴께요.]	I'll check my schedule and tell you	A soft way to say no. Often a polite pause or soft decline. Avoid pressing on the spot.
+Ch09_Story01	이번 열차가 막차입니다	[이번 녈차가 막차임니다]	This train is the last train.	Story 01 (The Last Train at Euljiro): Listen for this on subway platforms late at night.
+Ch09_Story01	잠깐만요!	[잠깐마뇨!]	Wait a second! / Excuse me!	Story 01 (The Last Train at Euljiro): Polite pause for doors, crowds, or waiters.
+Ch09_Story01	다행이네요!		What a relief!	Story 01 (The Last Train at Euljiro): Warm reaction when someone avoids a mishap.
+Ch09_Story01	덕분에 살았어요!	[덕뿌네 사라써요!]	You saved me! (Thanks to you!)	Story 01 (The Last Train at Euljiro): A warm thank-you to any helpful stranger or friend.
+Ch09_Story02	저장해 둔 곳	[저장해 둔 곧]	A place I bookmarked	Story 02 (The Secret of the Seongsu Einspänner): Useful when sharing your Seoul map pins with friends.
+Ch09_Story02	자신 있게	[자신 읻께]	Confidently	Story 02 (The Secret of the Seongsu Einspänner): Try ordering '자신 있게'. Even with an accent, many staff appreciate it.
+Ch09_Story02	젓지 마세요	[젇찌 마세요]	Please don't stir it	Story 02 (The Secret of the Seongsu Einspänner): From 젓다 (to stir). Sip cream-top coffees from the rim instead.
+Ch09_Story02	진짜 맛있어요!	[진짜 마시써요!]	It's really delicious!	Story 02 (The Secret of the Seongsu Einspänner): One of the best compliments you can give a barista or chef in Korea.
+Ch09_Story03	저 이거 안 시켰는데요	[저 이거 안 시켠는데요]	I didn't order this.	Story 03 (“It’s on the House!”): Handy if a dish lands on the wrong table, or turns out to be free.
+Ch09_Story03	서비스예요!		It's on the house! (Free)	Story 03 (“It’s on the House!”): Accept it unless you have an allergy or dietary restriction, and simply thank them.
+Ch09_Story03	잘 먹겠습니다!	[잘 먹껟씀니다!]	I will enjoy this meal! (Before eating)	Story 03 (“It’s on the House!”): Literally 'I will eat well.'
+Ch09_Story03	잘 먹었습니다!	[잘 머걷씀니다!]	Thank you, the meal was great! (Leaving)	Story 03 (“It’s on the House!”): Say this when leaving instead of tipping.
+Ch09_Story04	버스를 잘못 탔어요	[버스를 잘몯 타써요]	I got on the wrong bus.	Story 04 (Just One ‘ㅋ’): Works for the subway too: '지하철을 잘못 탔어요'.
+Ch09_Story04	10분만 늦을게요 ㅠㅠ	[십 뿐만 느즐께요 ㅠㅠ]	I'll be just 10 min late TT	Story 04 (Just One ‘ㅋ’): Soften a late text with ㅠㅠ or 죄송해요.
+Ch09_Story04	화난 줄 알았어!	[화난 줄 아라써!]	I thought you were mad!	Story 04 (Just One ‘ㅋ’): '~ㄴ 줄 알았어' means 'I thought that...', a common everyday pattern.
+Ch09_Story04	빵 터졌어!	[빵 터저써!]	I burst out laughing!	Story 04 (Just One ‘ㅋ’): Casual phrase when something makes you laugh hard.
+Ch09_Story05	혼자예요. 2인분 시킬게요!	[혼자예요. 이인분 시킬께요!]	Just me. I'll order 2 servings!	Story 05 (Solo at the Samgyeopsal Grill): A reliable phrase for ordering solo K-BBQ.
+Ch09_Story05	첫 점은 소금만!	[첟 쩌믄 소금만!]	First piece with salt only!	Story 05 (Solo at the Samgyeopsal Grill): Common advice at Korean BBQ spots.
+Ch09_Story05	한입에 쏙!	[한니베 쏙!]	Right in one bite!	Story 05 (Solo at the Samgyeopsal Grill): The usual way to eat a Korean ssam wrap.
+Ch09_Story05	된장찌개 추가요!		Add a doenjang-jjigae, please!	Story 05 (Solo at the Samgyeopsal Grill): '추가요' works whenever you add an item mid-meal.
+Ch09_Story06	무조건 ~(이)야!	[무조껀 ~(이)야!]	It's always ~! / Definitely ~!	Story 06 (Gwangjang Market in the Rain): E.g. '비 오는 날은 무조건 파전이야!'
+Ch09_Story06	겉바속촉	[걷빠속촉]	Crispy outside, moist inside	Story 06 (Gwangjang Market in the Rain): Short for 겉은 바삭하고 속은 촉촉하다.
+Ch09_Story06	톡 쏘는 맛	[톡 쏘는 맏]	A crisp, fizzy/tangy kick	Story 06 (Gwangjang Market in the Rain): Works for makgeolli, soda, or mustard sauce.
+Ch09_Story06	기억에 남는	[기어게 남는]	Memorable (stays in memory)	Story 06 (Gwangjang Market in the Rain): '가장 기억에 남는 저녁' = the most memorable dinner.
+Ch09_Story07	시차 때문에	[시차 때무네]	Because of jet lag	Story 07 (2 AM at the Hangang Convenience Store): '시차 때문에 잠이 안 와요' = Can't sleep from jet lag.
+Ch09_Story07	공짜		Free / freebie	Story 07 (2 AM at the Hangang Convenience Store): Casual and common. The polite or official word is 무료.
+Ch09_Story07	고수시네요!		You're a pro / master!	Story 07 (2 AM at the Hangang Convenience Store): Playful compliment for anyone skilled.
+Ch09_Story07	호로록 먹다	[호로롱 먹따]	To slurp noodles happily	Story 07 (2 AM at the Hangang Convenience Store): Use it when talking about eating ramyeon or kalguksu.
+Ch09_Story08	밥 한번 먹어요!	[바판번 머거요!]	Let's eat sometime! (Warm goodbye)	Story 08 (“Let’s Grab a Meal Sometime”): Reply cheerfully: '네, 좋아요! 조심히 가세요~' [네, 조아요! 조심히 가세요~]
+Ch09_Story08	진짜 반갑네요!	[진짜 반감네요!]	So nice to run into you!	Story 08 (“Let’s Grab a Meal Sometime”): For someone you already know. At a first meeting, say '처음 뵙겠습니다' [처음 뵙껟씀니다].
+Ch09_Story08	일정 확인해 볼게요	[일쩡 화긴해 볼께요]	I'll check my schedule.	Story 08 (“Let’s Grab a Meal Sometime”): Polite way to pause before saying yes or no.
+Ch09_Story08	금요일 7시 어때요?	[그묘일 일곱씨 어때요?]	How about Friday at 7?	Story 08 (“Let’s Grab a Meal Sometime”): Specific day and time signal a real invitation.
+Ch09_Story09	안 사면 손해!		Practically losing money if I don't buy it!	Story 09 (The Olive Young Trap): A common Olyeong Sale excuse.
+Ch09_Story09	택스 리펀드 해 주세요	[택쓰 리펀드 해 주세요]	Tax refund, please.	Story 09 (The Olive Young Trap): Say this before paying, with your physical passport ready.
+Ch09_Story09	어느새		Before I knew it	Story 09 (The Olive Young Trap): Useful storytelling phrase for time passing or full baskets.
+Ch09_Story09	제일 잘 나가는 거	[제일 잘 라가는 거]	The top bestseller	Story 09 (The Olive Young Trap): Ask a clerk when faced with 40 sunscreens.
+Ch09_Story10	헷갈려요	[헫깔려요]	I'm confused / I mix them up.	Story 10 (Again, Seoul): Honest phrase whenever directions get twisted.
+Ch09_Story10	1차 / 2차 가자!	[일차 / 이차 가자!]	Let's do Round 1 / Round 2!	Story 10 (Again, Seoul): Common Seoul night-out planning.
+Ch09_Story10	꼭 다시 올게요!	[꼭 따시 올께요!]	I'll definitely come back!	Story 10 (Again, Seoul): '꼭' means for sure or a promise.
+Ch09_Story10	조심히 가세요!		Travel safely! / Get home safe!	Story 10 (Again, Seoul): A warm Korean goodbye.

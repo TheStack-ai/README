@@ -395,17 +395,27 @@ function viewHome(){
   app.appendChild(route);
   app.appendChild(el("div", '<div id="anki" class="sec-rule">' +
     '<div class="lead" style="font-size:18px;">Free Anki flashcard decks</div>' +
-    '<div class="sub" style="margin-bottom:12px;">Two ready-made decks for Vol. 2 and Vol. 3, 725 cards in all. Tap to download, then open in Anki.</div>' +
+    '<div class="sub" style="margin-bottom:12px;">Two ready-made decks for Vol. 2 and Vol. 3, 725 cards in all. Tap to download, then open in Anki. For a spreadsheet or another flashcard app, take the plain list (.tsv).</div>' +
     '<div class="route">' +
       '<a class="stop" href="downloads/READ_SEOUL_Vol2_Core_Decoder.apkg" download>' +
         '<div class="dot green">V2</div>' +
         '<div class="name"><b>Vol. 2 · Core Decoder</b><span>371 cards · Fonts, sound changes, SOV, particles &amp; 50 verbs</span></div>' +
         '<div class="state">.apkg ↓</div>' +
       '</a>' +
+      '<a class="stop" href="downloads/READ_SEOUL_Vol2_Core_Decoder.tsv" download>' +
+        '<div class="dot green">V2</div>' +
+        '<div class="name"><b>Vol. 2 · Plain list</b><span>371 rows · Korean, sound, English &amp; note</span></div>' +
+        '<div class="state">.tsv ↓</div>' +
+      '</a>' +
       '<a class="stop" href="downloads/READ_SEOUL_Vol3_Live_Like_a_Local.apkg" download>' +
         '<div class="dot vermilion">V3</div>' +
         '<div class="name"><b>Vol. 3 · Live Like a Local</b><span>354 cards · Cafés, solo dining, slang, Konglish &amp; stories</span></div>' +
         '<div class="state">.apkg ↓</div>' +
+      '</a>' +
+      '<a class="stop" href="downloads/READ_SEOUL_Vol3_Live_Like_a_Local.tsv" download>' +
+        '<div class="dot vermilion">V3</div>' +
+        '<div class="name"><b>Vol. 3 · Plain list</b><span>354 rows · Korean, sound, English &amp; note</span></div>' +
+        '<div class="state">.tsv ↓</div>' +
       '</a>' +
     '</div></div>'));
   app.appendChild(el("div", renderBooksSection()));
